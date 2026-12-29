@@ -1,2 +1,2 @@
 Source/TiberiumEssence2_WithoutModStr.big filter=lfs diff=lfs merge=lfs -text
-Source/2.0TiberiumEssence2_WithoutModStr.big filter=lfs diff=lfs merge=lfs -text
+Source/2.0/TiberiumEssence2_WithoutModStr.big filter=lfs diff=lfs merge=lfs -text
