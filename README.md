@@ -57,6 +57,7 @@
 ## Благодарности
 * [Carnius](https://www.moddb.com/members/carnius) : Создание Tiberium Essence
 * [DarthJane](https://github.com/Qibbi) : Создание [WrathED](https://github.com/Qibbi/WrathEd2012)
+* [Starkku](https://github.com/Starkku) : Создание [CSFTool.exe](https://github.com/Starkku/CSFTool)
 * [AlexanderMS](https://web.archive.org/web/20200411001236/http://alexanderms.narod.ru/AboutCSFEditor.html) : Создание редактора [Turbo String Table Editor](https://web.archive.org/web/20200411001236/http://alexanderms.narod.ru/AboutCSFEditor.html)
 * [Sgor00](https://www.moddb.com/members/sgor00) : Советы по переименованию и компиляции карт
 * [m3tro](https://www.youtube.com/c/m3tro_romhack) : Советы по скриптам World Builder
