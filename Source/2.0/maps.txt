@@ -305,13 +305,13 @@ MSNSTR:RDS:ACT_I_NODBH:M3:BLACKHAND_OBJECTIVE_2|Задача 2: Позволит
 MSNSTR:RDS:ACT_I_NODBH:M3:BLACKHAND_OBJECTIVE_2_COMPLETE|ЕВА: Задача 2 выполнена.\nМутанты начинают восставать против ГСБ.
 MSNSTR:RDS:ACT_I_NODBH:M3:BLACKHAND_OBJECTIVE_3|Задача 3: Уничтожьте базу ГСБ.
 MSNSTR:RDS:ACT_I_NODBH:M3:BLACKHAND_OBJECTIVE_3_COMPLETE|ЕВА: Задача 3 выполнена.
-MSNSTR:RDS:ACT_I_NODBH:M3:NEXTSTAGE|Торговец Смертью: Вероятнее всего, ГСБ обвинит Призрака за эту атаку. Мы воспользуемся замешательством, чтобы перейти на следующую стадию планов Кейна.
+MSNSTR:RDS:ACT_I_NODBH:M3:NEXTSTAGE|Торговец Смертью: Вероятнее всего, ГСБ обвинит Призрака в этой атаке. Мы воспользуемся замешательством, чтобы перейти на следующую стадию планов Кейна.
 MSNSTR:RDS:ACT_I_NODBH:M3:BADNEWS|Мутант: Что это?! Эти Болваны предали нас! Я должен рассказать остальным!
 MSNSTR:RDS:ACT_I_NODBH:M3:BADNEWS2|Мутант: Все! Посмотрите на это! ГСБ планирует уничтожить нас всех!
 MSNSTR:RDS:ACT_I_NODBH:M3:BADNEWS3|Лидер мутантов: Я знал, что нельзя доверять Призраку! Уничтожить ********!
 MSNSTR:RDS:ACT_I_NODBH:M3:BADNEWS4|Солдат мутантов: УМРИ, МРАЗЬ!
 MSNSTR:RDS:ACT_I_NODBH:M3:GDIREVENGETEAMATTACKED|Солдат ГСБ: Подтверждена повсеместная агрессия мутантов! Разрешён огонь на поражение!
-MSNSTR:RDS:ACT_I_NODBH:M3:MUTANTREBELLIONBEGINS|Торговец Смертью: Это только начало. Присоединитесь к битве и зажгите огонь, который сожжёт ГСБ до тла!
+MSNSTR:RDS:ACT_I_NODBH:M3:MUTANTREBELLIONBEGINS|Торговец Смертью: Это только начало. Присоединитесь к битве и зажгите огонь, который сожжёт ГСБ дотла!
 MSNSTR:RDS:ACT_I_NODBH:M3:LOSESANCTUARY|МИССИЯ ПРОВАЛЕНА\nУбежище было уничтожено.
 MSNSTR:RDS:ACT_I_NODBH:M3:LOSEATTACKEDGDI|МИССИЯ ПРОВАЛЕНА\nВы атаковали ГСБ.\nНикогда не думал, что мне придётся сказать, что эта идея была провальной, но в итоге где мы оказались...
 MSNSTR:RDS:ACT_I_NODBH:M3:WIN|МИССИЯ ВЫПОЛНЕНА
@@ -329,12 +329,12 @@ MSNSTR:RDS:ACT_I_NODBH:M4:BLACKHAND_OBJECTIVE_1|Задача 1: Отстройт
 MSNSTR:RDS:ACT_I_NODBH:M4:BLACKHAND_OBJECTIVE_1_COMPLETE|ЕВА: Задача 1 выполнена.\nДержите позиции. Ваш союзник поможет вам в этом.
 MSNSTR:RDS:ACT_I_NODBH:M4:BLACKHAND_OBJECTIVE_2_EASY|Задача 2: Обороняйте лабораторию.\nЗадача 3: Обороняйте Тайные храмы Торговца Смертью. Как минимум 1 храм должен остаться.
 MSNSTR:RDS:ACT_I_NODBH:M4:BLACKHAND_OBJECTIVE_2_NORMAL|Задача 2: Обороняйте лабораторию.\nЗадача 3: Обороняйте Тайные храмы Торговца Смертью. Как минимум 4 храма должны остаться.
-MSNSTR:RDS:ACT_I_NODBH:M4:BLACKHAND_OBJECTIVE_2_HARD|Задача 2: Обороняйте лабораторию.\nЗадача 3: Обороняйте Тайные храмы Торговца Смертью. Все храм должны остаться.
-MSNSTR:RDS:ACT_I_NODBH:M4:BLACKHAND_OBJECTIVE_2_COMPLETE|ЕВА: Задача 2 и 3 выполнены.\nМы можем начать финальную фазу Дивинации.
+MSNSTR:RDS:ACT_I_NODBH:M4:BLACKHAND_OBJECTIVE_2_HARD|Задача 2: Обороняйте лабораторию.\nЗадача 3: Обороняйте Тайные храмы Торговца Смертью. Все храмы должны остаться.
+MSNSTR:RDS:ACT_I_NODBH:M4:BLACKHAND_OBJECTIVE_2_COMPLETE|ЕВА: Задачи 2 и 3 выполнены.\nМы можем начать финальную фазу Дивинации.
 MSNSTR:RDS:ACT_I_NODBH:M4:BLACKHAND_OBJECTIVE_3|Задача 4: Обороняйте лабораторию и храмы Торговца Смертью на протяжении 30 минут или уничтожьте все базы Чистильщиков.
-MSNSTR:RDS:ACT_I_NODBH:M4:BLACKHAND_OBJECTIVE_3_COMPLETE|ЕВА: Задача 4 выполнена.\nМы не cможем долго продержаться. Мы должны эвакуироваться вместе с Предсказанными.
+MSNSTR:RDS:ACT_I_NODBH:M4:BLACKHAND_OBJECTIVE_3_COMPLETE|ЕВА: Задача 4 выполнена.\nМы не сможем долго продержаться. Мы должны эвакуироваться вместе с Предсказанными.
 MSNSTR:RDS:ACT_I_NODBH:M4:STEALTHTECH|Торговец Смертью: Наши технологии маскировки нового поколения готовы к использованию.\nИспользуйте бомбардировщики Вертиго и Кобры, чтобы поразить страхом чёрные сердца Чистильщиков.
-MSNSTR:RDS:ACT_I_NODBH:M4:SHRINEUNDERATTACK|Тайный храм под атакой.\nВы должны защищать их!
+MSNSTR:RDS:ACT_I_NODBH:M4:SHRINEUNDERATTACK|Тайный храм под атакой.\nВы должны защищать его!
 MSNSTR:RDS:ACT_I_NODBH:M4:LOSEONESHRINE|Тайный храм уничтожен.\nОбороняйте остальные!
 MSNSTR:RDS:ACT_I_NODBH:M4:LOSESHRINES|Слишком много Тайных храмов было уничтожено.\nМИССИЯ ПРОВАЛЕНА
 MSNSTR:RDS:ACT_I_NODBH:M4:LOSELABSTRUCTURE|Лаборатория уничтожена.\nМИССИЯ ПРОВАЛЕНА
@@ -349,7 +349,7 @@ MSNSTR:RDS:ACT_I_NODBH:M5:BLACKHAND_OBJECTIVE_1|Задача 1: Найдите �
 MSNSTR:RDS:ACT_I_NODBH:M5:BLACKHAND_OBJECTIVE_1_COMPLETE|ЕВА: Задача 1 выполнена. Тени вернутся к основной группе.
 MSNSTR:RDS:ACT_I_NODBH:M5:BLACKHAND_OBJECTIVE_2|Задача 2: Захватите Центр управления ионным орудием.
 MSNSTR:RDS:ACT_I_NODBH:M5:BLACKHAND_OBJECTIVE_2_COMPLETE|ЕВА: Задача 2 выполнена.\nМы теперь контролируем Ионное орудие.
-MSNSTR:RDS:ACT_I_NODBH:M5:BLACKHAND_OBJECTIVE_3|Задача 3: Сравняйте с землёй базу Чистильщиков.
+MSNSTR:RDS:ACT_I_NODBH:M5:BLACKHAND_OBJECTIVE_3|Задача 3: Сровняйте с землёй базу Чистильщиков.
 MSNSTR:RDS:ACT_I_NODBH:M5:BLACKHAND_OBJECTIVE_3_COMPLETE|ЕВА: Задача 3 выполнена.\nМСЦ в пути.
 MSNSTR:RDS:ACT_I_NODBH:M5:BLACKHAND_OBJECTIVE_4|Задача 4: Уничтожьте все аванпосты и крепость Чистильщиков.
 MSNSTR:RDS:ACT_I_NODBH:M5:BLACKHAND_OBJECTIVE_5|Задача 5: Доставьте Монток к краю Красной Зоны.
@@ -366,15 +366,15 @@ MSNSTR:RDS:ACT_I_NODBH:M5:LOSEIONCANNON|МИССИЯ ПРОВАЛЕНА\nЦен�
 MSNSTR:RDS:ACT_I_NODBH:M5:LOSEMONTAUK|МИССИЯ ПРОВАЛЕНА\nМонток уничтожен. Предсказанные были убиты.
 MSNSTR:RDS:ACT_I_NODBH:M5:WIN|МИССИЯ ВЫПОЛНЕНА\nМонток на пути к Кейну.\nПредсказанные в безопасности.
 MSNSTR:PLAYMSBK:NODSREVOLUTION:M1:TERDES|Ядро не здесь! Согласно записям Нод оно расположено к северу от вашей базы!
-MSNSTR:PLAYMSBK:NODSREVOLUTION:M1:FAKECOREDEST|Хорошая работа. Теперь атакуйте ядро КАБАЛа, расположенного к северу от базы Нод.
-MSNSTR:PLAYMSBK:NODSREVOLUTION:M1:INTRO_1|Мы получили сигланы ядра КАБАЛа в этом регионе. Вы должны разузнать, находится ли оно тут, а если найдёте его - уничтожить.
+MSNSTR:PLAYMSBK:NODSREVOLUTION:M1:FAKECOREDEST|Хорошая работа. Теперь атакуйте ядро КАБАЛа, расположенное к северу от базы Нод.
+MSNSTR:PLAYMSBK:NODSREVOLUTION:M1:INTRO_1|Мы получили сигналы ядра КАБАЛа в этом регионе. Вы должны разузнать, находится ли оно тут, а если найдёте его - уничтожить.
 MSNSTR:PLAYMSBK:NODSREVOLUTION:M1:INTRO_2|Уничтожьте войска Нод на вашей позиции развёртывания.
 MSNSTR:PLAYMSBK:NODSREVOLUTION:M1:DESTNODBASE|Великолепно, Командир. Продвигайтесь вперёд и уничтожьте базу Нод.
 MSNSTR:PLAYMSBK:NODSREVOLUTION:M1:AMBUSH|Засада Мутантов! Будьте начеку, их должно быть больше в этом регионе.
 MSNSTR:PLAYMSBK:NODSREVOLUTION:M2:HELP|Здесь предположительно располагаются Энергостанции КАБАЛа.\nУничтожьте их.
 MSNSTR:PLAYMSBK:NODSREVOLUTION:M2:POWEROFF|Похоже, что КАБАЛ имел дополнительные Энергостанции.\nБез них ему будет тяжело.
 MSNSTR:PLAYMSBK:NODSREVOLUTION:M2:WIN1STPART|Хорошая работа, теперь вы должны очистить путь для Кейна.\nВоспользуйтесь этой пехотой.
-MSNSTR:PLAYMSBK:NODSREVOLUTION:M2:INTRO1|Кейн содержиться в ядре КАБАЛа к северо-востоку отсюда.\nЗахватите ядро, чтобы мы вернули Кейна.
+MSNSTR:PLAYMSBK:NODSREVOLUTION:M2:INTRO1|Кейн содержится в ядре КАБАЛа к северо-востоку отсюда.\nЗахватите ядро, чтобы мы вернули Кейна.
 MSNSTR:PLAYMSBK:NODSREVOLUTION:M2:INTRO2|Сделайте это быстро и незаметно. Не потеряйте своего Диверсанта.
 MSNSTR:PLAYMSBK:NODSREVOLUTION:M2:PART2PHASE1|Уничтожьте Штаб ГСБ, чтобы отключить их способность обнаруживать замаскированные объекты.
 MSNSTR:PLAYMSBK:NODSREVOLUTION:M2:KANE|Теперь сопроводите Кейна до вашей базы \nв целости и сохранности.\nНе допустите его смерти по пути!
@@ -386,7 +386,7 @@ MSNSTR:PLAYMSBK:NODSREVOLUTION:M3:ATTACK4|Как только Ядерная р�
 MSNSTR:PLAYMSBK:NODSREVOLUTION:M3:INTRO|Используйте выделенные вам войска, \nчтобы получить доступ к ресурсам Нод в регионе.
 MSNSTR:PLAYMSBK:NODSREVOLUTION:M3:FIRSTBASE|Три базы расположены к северу отсюда. Распространите слово Кейна!
 MSNSTR:PLAYMSBK:NODSREVOLUTION:M4:GDIDEATH|Прекрасно. А теперь, сфокусируйтесь на шагоходе.\nУничтожьте его и захватите его корпус.
-MSNSTR:PLAYMSBK:NODSREVOLUTION:M4:LASTORDER|Теперь сопроводите шагоход в безопасное место, \nи не допустите его уничтожени.
+MSNSTR:PLAYMSBK:NODSREVOLUTION:M4:LASTORDER|Теперь сопроводите шагоход в безопасное место, \nи не допустите его уничтожения.
 MSNSTR:PLAYMSBK:NODSREVOLUTION:M4:ATTACK|Одного шагохода недостаточно. Вы должны захватить Лабораторию,\nрасположенную на базе противника.
 MSNSTR:PLAYMSBK:NODSREVOLUTION:M4:BASECONTROL|Уничтожьте все войска ГСБ в регионе перед тем,\nкак вы начнёте продвигаться вперёд.
 MSNSTR:PLAYMSBK:NODSREVOLUTION:M4:INTRO1|Командир, быстро продвигайтесь на юг \nи восстановите связь с нашей местной базой.
@@ -397,11 +397,11 @@ MSNSTR:PLAYMSBK:NODSREVOLUTION:M4:INTRO2|Используйте Тени, что
 MSNSTR:PLAYMSBK:NODSREVOLUTION:M5:WAVE1|ГСБ запустило парад, чтобы уничтожить базу. Остановите их!
 MSNSTR:PLAYMSBK:NODSREVOLUTION:M5:LASTORDER|Мятежники развернули базу на северо-западе. Уничтожьте её!
 MSNSTR:PLAYMSBK:NODSREVOLUTION:M5:WALLATTACK|ГСБ хранит прототип танка Мамонт Первой Тибериевой Войны\nв этом Военном заводе. Уничтожьте его.
-MSNSTR:PLAYMSBK:NODSREVOLUTION:M5:HAVOCATTACK|Хорошая работа, Командир. Теперь захватите статую Хавока,\nнаходяшуюся в восточной части парка.
+MSNSTR:PLAYMSBK:NODSREVOLUTION:M5:HAVOCATTACK|Хорошая работа, Командир. Теперь захватите статую Хавока,\nнаходящуюся в восточной части парка.
 MSNSTR:PLAYMSBK:NODSREVOLUTION:M5:HAVOC|Очень хорошо, Командир! Разверните небольшую базу в регионе.
-MSNSTR:PLAYMSBK:NODSREVOLUTION:M5:INTRO|У ГСБ имеется грузовик с ядерной боеголовкой на востоке.\nЗахватите его, избегая сопровтиления противника.
-MSNSTR:PLAYMSBK:NODSREVOLUTION:M5:NUKECONTROL|Грузовик с ядерной боеголовкой подъедет к стене и самоуничтожиться.
-MSNSTR:THEFINNISHGUY:ROTF:M1:MUTANTS|Спасибо, что помогли нам. Возьмите наших войнов с собой.
+MSNSTR:PLAYMSBK:NODSREVOLUTION:M5:INTRO|У ГСБ имеется грузовик с ядерной боеголовкой на востоке.\nЗахватите его, избегая сопротивления противника.
+MSNSTR:PLAYMSBK:NODSREVOLUTION:M5:NUKECONTROL|Грузовик с ядерной боеголовкой подъедет к стене и самоуничтожится.
+MSNSTR:THEFINNISHGUY:ROTF:M1:MUTANTS|Спасибо, что помогли нам. Возьмите наших воинов с собой.
 MSNSTR:THEFINNISHGUY:ROTF:M1:ATTACK1|ГСБ атакует! Не позвольте им уничтожить церковь!
 MSNSTR:THEFINNISHGUY:ROTF:M1:TEXT11|Ходите по городам и собирайте мутантов для особой миссии.
 MSNSTR:THEFINNISHGUY:ROTF:M1:TEXT5|Смотрите - они отступают! Мы победили!
@@ -438,7 +438,7 @@ MSNSTR:THEFINNISHGUY:COOPEVAC:STRING3|Мутанты нападают. Обор�
 MSNSTR:THEFINNISHGUY:COOPEVAC:STRING4|4 Хижины мутантов координируют атаки мутантов в регионе. Они должны быть уничтожены.
 MSNSTR:THEFINNISHGUY:COOPEVAC:STRING5|Дополнительная задача: Мы теряем связь. Захватите радарную станцию Инженером.
 MSNSTR:THEFINNISHGUY:COOPEVAC:STRING6|Разведка сообщает о наличии тяжёлого ПВО на окраинах города,\nа также противотанковых войск в центре города.
-MSNSTR:THEFINNISHGUY:COOPEVAC:STRING10|Центральное команование передало разрешило использование орбитальной бомбардировки и высадки десанта.
+MSNSTR:THEFINNISHGUY:COOPEVAC:STRING10|Центральное командование разрешило использование орбитальной бомбардировки и высадки десанта.
 MSNSTR:SPR:JTB:M1:DESTROYTHEMUTANTHOVEL|Задача 1: Уничтожьте Торговый аванпост мутантов.
 MSNSTR:SPR:JTB:M1:DESTROYTHEGDIAIRFIELD|Задача 2: Уничтожьте авиабазу ГСБ.
 MSNSTR:SPR:JTB:M1:DESTROYTHEGDIBASE|Задача 3: Уничтожьте базу ГСБ.
@@ -472,7 +472,7 @@ MSNSTR:CNCFIN:ENHMP:M5:OBJECTIVE1DONE|Задача 1 выполнена.
 MSNSTR:CNCFIN:ENHMP:M5:OBJECTIVE2|Задача 2: Уничтожьте базу ГСБ.
 MSNSTR:CNCFIN:ENHMP:M5:OBJECTIVE2DONE|Задача 2 выполнена.
 MSNSTR:CNCFIN:ENHMP:M5:BOTHOBJECTIVESDONE|ЛЕГИОН: Все задачи выполнены.\nМИССИЯ ВЫПОЛНЕНА.
-MSNSTR:CNCFIN:ENHMP:M5:TECHBUILDINGS|ЛЕГИОН: Захватите Добывающие кобинаты и Хранилища тиберия,\nчтобы получить дополнительный доход.
+MSNSTR:CNCFIN:ENHMP:M5:TECHBUILDINGS|ЛЕГИОН: Захватите Добывающие комбинаты и Хранилища тиберия,\nчтобы получить дополнительный доход.
 MSNSTR:CNCFIN:ENHMP:M5:SPINNINGTHINGY|Мои поздравления, Командир, вы нашли странный крутящийся предмет.\nМы не знаем, что это такое. Скорее даже не хотим знать. Оно идеально.
 MSNSTR:CNCFIN:ENHMP:M5:REAPERCODES|Коды активации киборгов Жнец загрузятся через:
 MSNSTR:CNCFIN:ENHMP:M5:CYBORGCODES|Коды активации Киборгов загрузятся через:
@@ -492,7 +492,7 @@ MSNSTR:PLAYMSBK:TWTEAW:M1:OBJ3|К северу имеется аванпост �
 MSNSTR:PLAYMSBK:TWTEAW:M1:OBJ4|Найдены Энергостанции ГСБ. Уничтожьте их вместе с базой.
 MSNSTR:PLAYMSBK:TWTEAW:M2:INTRO|Захватите доки и ожидайте прибытия флота.
 MSNSTR:PLAYMSBK:TWTEAW:M2:BASECONTROL|Прекрасная работа, Командир. \nА теперь ожидайте прибытия флота.
-MSNSTR:PLAYMSBK:TWTEAW:M2:FLEETTRANS|Флот не может подойти к побережью из-за Артеллирийских позиций.
+MSNSTR:PLAYMSBK:TWTEAW:M2:FLEETTRANS|Флот не может подойти к побережью из-за Артиллерийских позиций.
 MSNSTR:PLAYMSBK:TWTEAW:M2:MCVMOVE|Группа МСЦ была окружена. Спасите группу.
 MSNSTR:PLAYMSBK:TWTEAW:M2:MCVSAVE|Вы прибыли слишком поздно, МСЦ был перехвачен Хищниками.
 MSNSTR:PLAYMSBK:TWTEAW:M3:INTRO|Уничтожьте все войска ГСБ на вашем пути.\nПомогите защитникам базы.
@@ -509,7 +509,7 @@ MSNSTR:PLAYMSBK:TWTEAW:M4:INTRO1|Уничтожьте ПВО ГСБ.
 MSNSTR:PLAYMSBK:TWTEAW:M5:BANSHEE|Защищайте Диспетчерский пункт любой ценой и не теряйте Банши.
 MSNSTR:PLAYMSBK:TWTEAW:M5:DESTROYGDI|Мы должны скрыть свои планы в этом регионе.\nНайдите и уничтожьте базу ГСБ.
 MSNSTR:PLAYMSBK:TWTEAW:M5:SECOBJ|Мы могли бы воспользоваться помощью мутантов. Захватите их местный штаб.
-MSNSTR:PLAYMSBK:TWTEAW:M5:MHDESTROY|Командир, захватите Диспетчерский пункт, чтобы\nвосстановить контрорль над базой.
+MSNSTR:PLAYMSBK:TWTEAW:M5:MHDESTROY|Командир, захватите Диспетчерский пункт, чтобы\nвосстановить контроль над базой.
 MSNSTR:PLAYMSBK:TWTEAW:M5:GDIASSAULT|ГСБ скоро атакует нашу главную базу. Защитите её любой ценой.
 MSNSTR:PLAYMSBK:TWTEAW:M5:MUTAWARNING|Мутанты хорошо вооружены. Продвигайтесь с осторожностью!
 MSNSTR:PLAYMSBK:TWTEAW:M5:AVAREIN|Командир, их войска слишком сильны. Воспользуйтесь Аватарами!
@@ -518,7 +518,7 @@ MSNSTR:PLAYMSBK:TWTEAW:M5:GDIPATDESTR|ГСБ имеет войска в этом
 MSNSTR:THEFINNISHGUY:DT:M1:TEXT2|Укрепите центр управления синей зоны B1, пока он не был уничтожен!
 MSNSTR:THEFINNISHGUY:DT:M1:ATTACK1|Это происходит во всех синих зонах.\nВозвращайтесь к базе и ожидайте худшего!
 MSNSTR:THEFINNISHGUY:DT:M1:AMBUSH|Командир, посмотрите на это.
-MSNSTR:THEFINNISHGUY:DT:M1:TEXT1|Мы потеряли взять с патрулём на севере. Выясните, что произошло.
+MSNSTR:THEFINNISHGUY:DT:M1:TEXT1|Мы потеряли связь с патрулём на севере. Выясните, что произошло.
 MSNSTR:THEFINNISHGUY:DT:M2:OBJ2|Атака отражена, однако мы не можем действовать свободно,\nпока у Нод имеется система ПВО в регионе. Уничтожьте её.
 MSNSTR:THEFINNISHGUY:DT:M2:START|Этот мост жизненно важен для нашего выживания. Помогите его защитить!
 MSNSTR:THEFINNISHGUY:DT:M3:OBJ3|87-ая пехотная дивизия контролирует побережье. Настало время зачистить мост\nи уничтожить Штаб Нод в этом регионе.
@@ -549,8 +549,8 @@ MSNSTR:THENODCOMMANDER:TB:INTRO_START_CRONOTERD|Поместите юнита в
 MSNSTR:THENODCOMMANDER:TB:INTRO_PART1_CRONOTERD|Поместив юнита в красный прямоугольник в правом нижнем углу\nкарты, вы тем самым заспавните его на Арене.
 MSNSTR:THENODCOMMANDER:TB:INTRO_PART3_CRONOTERD|Это Боевая Арена (или просто Арена). \nВы можете убивать юниты на этой Арене.
 MSNSTR:THENODCOMMANDER:TB:INTRO_PART4_CRONOTERD|За каждые 20 убийств вы будете получать Инженера в Арене Покупок.
-MSNSTR:THENODCOMMANDER:TB:INTRO_PART5_CRONOTERD|Это Арена Покупок (он же Магазин), где будут спавниться Инженеры.
-MSNSTR:THENODCOMMANDER:TB:INTRO_PART6_CRONOTERD|Цена новых юнитов определяется Инженерами, а показывается\nцена возле них в виде зажжёных флаеров.
+MSNSTR:THENODCOMMANDER:TB:INTRO_PART5_CRONOTERD|Это Арена Покупок (она же Магазин), где будут спавниться Инженеры.
+MSNSTR:THENODCOMMANDER:TB:INTRO_PART6_CRONOTERD|Цена новых юнитов определяется Инженерами, а показывается\nцена возле них в виде зажжённых флаеров.
 MSNSTR:THENODCOMMANDER:TB:INTRO_PART7_CRONOTERD|Авиация находится в Бонусной Зоне Покупок, где Инженер стоит 100 убийств.
 MSNSTR:THENODCOMMANDER:TB:INTRO_PART8_CRONOTERD|Оплаченный юнит будет появляться здесь и\nможет быть заспавлен на Арене.
 MSNSTR:THENODCOMMANDER:TB:INTRO_PART9_CRONOTERD|Запомните: не потеряйте свою базу, иначе вы проиграете!
@@ -583,7 +583,7 @@ MSNSTR:OAKS:MAD:MONTAUK5|ЛЕГИОН: Монток собран на 84%...
 MSNSTR:OAKS:MAD:MISSION1|Задача 2: Уничтожьте все Сборочные Платформы гостей,\nчтобы протестировать возможности Монтока.
 MSNSTR:ABRAMS111:AYERSROCK:OBJ1|Задача: Обороняйте базу ГСБ.
 MSNSTR:ABRAMS111:AYERSROCK:OBJ1_DETAIL|Ваша база - это последний аванпост ГСБ в регионе. Нашу главную базу снесли основные силы Нод в Австралии. Берегите базу как зеницу ока и ожидайте прибытия подкрепления, которое поможет отбить столь масштабную атаку Братства.
-MSNSTR:SAMMO87:OPRAHRICH:WELCOME|Командир, в регионе есть заброшенная база Нод на юго-западе.\nЗахватите Сборочный Цех, чтобы увеличить свою армию!\n\nТакже в регионе есть Штаб ГСБ севернее базы Нод.\nЗавхватив его, вы получите доступ к разведсети ГСБ.
+MSNSTR:SAMMO87:OPRAHRICH:WELCOME|Командир, в регионе есть заброшенная база Нод на юго-западе.\nЗахватите Сборочный Цех, чтобы увеличить свою армию!\n\nТакже в регионе есть Штаб ГСБ севернее базы Нод.\nЗахватив его, вы получите доступ к разведсети ГСБ.
 MSNSTR:RDS:ACT_I_ZOCOM_ALT:INTRO1|****НАСТРОЙКА УПРАВЛЕНИЯ ПОЛЕМ БОЯ**** Пожалуйста, подождите...
 MSNSTR:RDS:ACT_I_ZOCOM_ALT:INTRO2|Генерал Митчелл: Командир, Призрак, приветствую от имени Стальных Когтей.
 MSNSTR:RDS:ACT_I_ZOCOM_ALT:INTRO3|Генерал Митчелл: Лидер Чёрной Руки - Маркион - прячется\nв этой крепости. Уничтожьте цитадель... и самая большая\nподфракция Нод будет полностью уничтожена.
@@ -601,7 +601,7 @@ MSNSTR:RDS:SCRINCAMP:M1:SCRIN1_OBJECTIVE_1_DETAIL|Захватите Сборо�
 MSNSTR:RDS:SCRINCAMP:M1:SCRIN1_OBJECTIVE_2|Задача 2: Уничтожьте базу ГСБ.
 MSNSTR:RDS:SCRINCAMP:M1:SCRIN1_OBJECTIVE_2_DETAIL|Чтобы спасти оставшиеся силы у Предела-18, мы должны уничтожить местную базу ГСБ.
 MSNSTR:RDS:SCRINCAMP:M1:SCRIN1_OBJECTIVE_3|Задача 3: Левиафан должен выжить.
-MSNSTR:RDS:SCRINCAMP:M1:SCRIN1_OBJECTIVE_3_DETAIL|С помощью Левиафана мы сможете уничтожить базу ГСБ. Только не будьте безрассудны - если корабль будет уничтожен, то вы умрёте.
+MSNSTR:RDS:SCRINCAMP:M1:SCRIN1_OBJECTIVE_3_DETAIL|С помощью Левиафана мы сможем уничтожить базу ГСБ. Только не будьте безрассудны - если корабль будет уничтожен, то вы умрёте.
 MSNSTR:RDS:SCRINCAMP:M1:SCRIN1_OBJECTIVE_4|Задача 4: Расследуйте останки Предела-18.
 MSNSTR:RDS:SCRINCAMP:M1:SCRIN1_OBJECTIVE_4_DETAIL|Теперь, когда мы устранили проблему с ГСБ, мы можем безопасно исследовать Предел-18 и спасти то, что можем.
 MSNSTR:RDS:SCRINCAMP:M1:MOTHERSHIP_DEPLOYED|Обнаружена укреплённая оборона ГСБ.\nВысылаем Левиафан.
@@ -623,7 +623,7 @@ MSNSTR:RDS:CABAL:M1:CABAL_SCAN_TIMER|База мутантов будет обн
 MSNSTR:RDS:CABAL:M1:INTRO1|****НАСТРОЙКА УПРАВЛЕНИЯ ПОЛЕМ БОЯ**** Пожалуйста, подождите...
 MSNSTR:RDS:CABAL:M1:INTRO2|КАБАЛ: Мутанты-вредители украли мою технологию \nмаскировки и используют её против меня.
 MSNSTR:RDS:CABAL:M1:INTRO3|КАБАЛ: Как только Я найду их базу, Я покараю их ядерной ракетой.
-MSNSTR:RDS:CABAL:M1:INTRO4|КАБАЛ: Вредители построили своё супероружие.\nЕсли они обнаружат мою базу, то однозначно\nвозпользуются своим супероружием против неё.
+MSNSTR:RDS:CABAL:M1:INTRO4|КАБАЛ: Вредители построили своё супероружие.\nЕсли они обнаружат мою базу, то однозначно\nвоспользуются своим супероружием против неё.
 MSNSTR:RDS:CABAL:M1:CONTROLONLINE|****УПРАВЛЕНИЕ ПОЛЕМ БОЯ ВКЛЮЧЕНО****\nМаскировка - это ключ.
 MSNSTR:RDS:CABAL:M1:CABAL_OBJECTIVE_1|Задача 1: Не допустите обнаружения базы мутантами,\nпока сканирование не завершится.
 MSNSTR:RDS:CABAL:M1:CABAL_OBJECTIVE_2|Задача 2: Истребите всех мутантов.
@@ -635,7 +635,7 @@ MSNSTR:RDS:CABAL:M2:INTRO1|****НАСТРОЙКА УПРАВЛЕНИЯ ПОЛЕ�
 MSNSTR:RDS:CABAL:M2:INTRO2|КАБАЛ: ГСБ запускает массовое производство шагоходов Мамонт.
 MSNSTR:RDS:CABAL:M2:INTRO3|КАБАЛ: Этот комплекс должен быть стёрт с лица земли, \nчтобы шагоходы не представляли для меня никакой угрозы.
 MSNSTR:RDS:CABAL:M2:CONTROLONLINE|****УПРАВЛЕНИЕ ПОЛЕМ БОЯ ВКЛЮЧЕНО****
-MSNSTR:RDS:CABAL:M2:CABAL2_OBJECTIVE_1|Задача 1: Захватите Строительный Цех и Штаб ГСБ.
+MSNSTR:RDS:CABAL:M2:CABAL2_OBJECTIVE_1|Задача 1: Захватите Сборочный цех и Штаб ГСБ.
 MSNSTR:RDS:CABAL:M2:CABAL2_OBJECTIVE_2|Задача 2: Найдите и уничтожьте первый шагоход Мамонт.
 MSNSTR:RDS:CABAL:M2:CABAL2_OBJECTIVE_3|Задача 3: Уничтожьте оставшиеся шагоходы Мамонт и\nЦентры орбитального развёртывания.
 MSNSTR:RDS:CABAL:M2:CABAL_OBJECTIVE_1_COMPLETE|Задача 1 выполнена.
@@ -650,8 +650,8 @@ MSNSTR:RDS:CABAL:M3:INTRO1|****НАСТРОЙКА УПРАВЛЕНИЯ ПОЛЕ�
 MSNSTR:RDS:CABAL:M3:INTRO2|КАБАЛ: Настало время устранить людей и мутантов\nиз уравнения. Они все умрут.
 MSNSTR:RDS:CABAL:M3:CONTROLONLINE|****УПРАВЛЕНИЕ ПОЛЕМ БОЯ ВКЛЮЧЕНО****
 MSNSTR:RDS:CABAL:M3:IONSTORMAPPROCHING|Приближается ионная буря.
-MSNSTR:RDS:CABAL:M3:IONSTORMINTENSIFIED|Сейчас ионная буря усилилась до 2 категории.
-MSNSTR:RDS:CABAL:M3:IONSTORMINTENSIFIED2|Сейчас ионная буря усилилась до 3 категории.
+MSNSTR:RDS:CABAL:M3:IONSTORMINTENSIFIED|Сейчас ионная буря усилилась до 2-ой категории.
+MSNSTR:RDS:CABAL:M3:IONSTORMINTENSIFIED2|Сейчас ионная буря усилилась до 3-ей категории.
 MSNSTR:RDS:CABAL:M3:IONSTORMHERE|Внимание: Началась ионная буря!
 MSNSTR:RDS:CABAL:M3:CABAL3_OBJECTIVE_1|Задача 1: Захватите или уничтожьте Устройство управления погодой.
 MSNSTR:RDS:CABAL:M3:CABAL3_OBJECTIVE_1_COMPLETE|Задача 1 выполнена.\nИонная буря начинает утихать.
@@ -675,8 +675,8 @@ MSNSTR:RDS:CABAL:M4:OBJECTIVE_2|Задача 2: Уничтожьте базу Г
 MSNSTR:RDS:CABAL:M4:OBJECTIVE_2_COMPLETE|Задача 2 выполнена.\nГСБ потерпел поражение.
 MSNSTR:RDS:CABAL:M4:TOWN1CAPTURED|Гражданский город захвачен.\n- - - Доступно производство киборгов - - -\n- - - Запущена подпрограмма сбора - - -
 MSNSTR:RDS:CABAL:M4:MUTANTTOWNCAPTURED|Город мутантов захвачен.\n- - - Доступны киборги Облитератор - - -\n- - - Запущена подпрограмма сбора - - -\n- - - Киборги оснащены Тибериевыми лазерами - - -
-MSNSTR:RDS:CABAL:M4:EASTCITYCAPTURED|Восточная часть города захвачена.\n- - - Доступна авиация - - -\n- - - Захвачены Хранилища - - -\n- - - Жнецы оснажены Тибериевыми ракетами - - -
-MSNSTR:RDS:CABAL:M4:CITYCENTRECAPTURED|Центр города захвачен.\n- - - Прозводство киборгов расширено - - -\n- - - Захвачены хранилища тиберия - - -\n- - - Облитераторы улучшены Тибериевыми источниками питания - - -
+MSNSTR:RDS:CABAL:M4:EASTCITYCAPTURED|Восточная часть города захвачена.\n- - - Доступна авиация - - -\n- - - Захвачены Хранилища - - -\n- - - Жнецы оснащены Тибериевыми ракетами - - -
+MSNSTR:RDS:CABAL:M4:CITYCENTRECAPTURED|Центр города захвачен.\n- - - Производство киборгов расширено - - -\n- - - Захвачены хранилища тиберия - - -\n- - - Облитераторы улучшены Тибериевыми источниками питания - - -
 MSNSTR:RDS:CABAL:M4:GDIRETALIATES|Внимание: ГСБ мобилизует свои войска.
 MSNSTR:RDS:CABAL:M4:WOLOLO|Ваши киборги бегут из-за ошибки и их требуется перезапустить.\nЕсли желаете знать больше - поищите в сети ошибку:\nBLUE SCREEN OF DEATH WOLOLO RED SCREEN OF DEATH
 MSNSTR:RDS:CABAL:M4:WIN|МИССИЯ ВЫПОЛНЕНА
@@ -691,8 +691,8 @@ MSNSTR:RDS:CABAL:M5:TRAINMOVING|КАБАЛ: Поезд движется к сл�
 MSNSTR:RDS:CABAL:M5:TRAINSTOPPED|КАБАЛ: Поезд остановился.
 MSNSTR:RDS:CABAL:M5:TRAINUNDERATTACK|ВНИМАНИЕ: Поезд атакован.
 MSNSTR:RDS:CABAL:M5:NODDESTROYSCABALHARVESTING|КАБАЛ: Нодовцы уничтожили большую добывающую базу.\nПеренаправляю оставшиеся ресурсы к Ядру.
-MSNSTR:RDS:CABAL:M5:GDIHACKSCYBORGS|ВНИМАНИЕ: Замечен вирус! Все система заражена! \nПопытка очистка системы...
-MSNSTR:RDS:CABAL:M5:CYBORGSPURGED|КАБАЛ: Система полностью очищена.\nКонтроль над системой восстановлен.\nЗамечены значительные потери в киборгов.
+MSNSTR:RDS:CABAL:M5:GDIHACKSCYBORGS|ВНИМАНИЕ: Замечен вирус! Вся система заражена! \nПопытка очистки системы...
+MSNSTR:RDS:CABAL:M5:CYBORGSPURGED|КАБАЛ: Система полностью очищена.\nКонтроль над системой восстановлен.\nЗамечены значительные потери среди киборгов.
 MSNSTR:RDS:CABAL:M5:TRAINDESTROYED|КАБАЛ: Поезд уничтожен. Вероятность моего выживания - 0%.
 MSNSTR:RDS:CABAL:M5:TRAINSURVIVES|КАБАЛ: Поезд эвакуировался. Строю Защитника Ядра.\nВсем войскам - немедленно вернуться к Ядру.
 MSNSTR:RDS:CABAL:M5:WIN|МИССИЯ ВЫПОЛНЕНА
@@ -739,7 +739,7 @@ MSNSTR:RDS:CABAL:M7:IONSTORMAPPROCHING|Внимание: Приближаетс�
 MSNSTR:RDS:CABAL:M7:IONSTORMHERE|Внимание: Началась ионная буря!
 MSNSTR:RDS:CABAL:M7:CONTROLONLINE|****УПРАВЛЕНИЕ ПОЛЕМ БОЯ ВКЛЮЧЕНО****
 MSNSTR:RDS:CABAL:M7:DESTROYFIRESTORMPOWERPLANTS|Задача: Уничтожьте Энергостанции, подпитывающие купол.
-MSNSTR:RDS:CABAL:M7:FIRESTORMOFFLINE|КАБАЛ: Генератор купола огненной бури отключён.\nЦентр управления ионного орудия уязвим.
+MSNSTR:RDS:CABAL:M7:FIRESTORMOFFLINE|КАБАЛ: Генератор купола огненной бури отключён.\nЦентр управления ионным орудием уязвим.
 MSNSTR:RDS:CABAL:M7:EXTERMINATETHEMALL|Задача: Убейте всех.
 MSNSTR:RDS:CABAL:M7:BEACHHEADSECURED|КАБАЛ: Побережье зачищено.\nИсполнение подпрограмм истребления.
 MSNSTR:RDS:CABAL:M7:TERMINATECORTEZ|Задача: Убейте Кортеза (Командос).
@@ -767,7 +767,7 @@ MSNSTR:RDS:ACT_I_FRGTN:M1:FORGOT1_OBJECTIVE_3FAKE|Задача 3: Отомсти
 MSNSTR:RDS:ACT_I_FRGTN:M1:FORGOT1_OBJECTIVE_3_DETAILFAKE|Нод убили наших товарищей! Мы должны найти их войска, чтобы спустить на них свою месть. Убейте защитников базы, чтобы мы могли захватить Центр управления.
 MSNSTR:RDS:ACT_I_FRGTN:M1:FORGOT1_OBJECTIVE_3|Задача 3: Уничтожьте Киборгов на базе Нод. НЕ УНИЧТОЖАЙТЕ Центр управления.
 MSNSTR:RDS:ACT_I_FRGTN:M1:FORGOT1_OBJECTIVE_3_DETAIL|Киборги? Но КАБАЛ мёртв! Мы должны узнать больше. Убейте киборгов!
-MSNSTR:RDS:ACT_I_FRGTN:M1:FORGOT1_OBJECTIVE_4|Задача 3: Защищайте Центр управления.
+MSNSTR:RDS:ACT_I_FRGTN:M1:FORGOT1_OBJECTIVE_4|Задача 4: Защищайте Центр управления.
 MSNSTR:RDS:ACT_I_FRGTN:M1:FORGOT1_OBJECTIVE_4_DETAIL|Этот Центр управления может помочь нам найти и объединить Забытых. Защитите его!
 MSNSTR:RDS:ACT_I_FRGTN:M1:FORGOT1_OBJECTIVE_5|Задача 5: Уничтожьте Тайный храм КАБАЛа.
 MSNSTR:RDS:ACT_I_FRGTN:M1:FORGOT1_OBJECTIVE_5_DETAIL|Мы не можем зачистить регион, пока Тайный храм КАБАЛа стоит. Уничтожьте его!
@@ -791,21 +791,21 @@ MSNSTR:RDS:ACT_I_FRGTN:M2:CABAL_ATTACK_TIMER|Войска КАБАЛа приб�
 MSNSTR:RDS:ACT_I_FRGTN:M2:GHOST_SPEAKS_1|Призрак: КАБАЛ приближается! Подготовьте оборону!
 MSNSTR:RDS:ACT_I_FRGTN:M2:LEADER_SPEAKS_1|Староста деревни: Понял, Призрак! Возьми моих братьев себе на помощь!
 MSNSTR:RDS:ACT_I_FRGTN:M2:GHOST_SPEAKS_2|Призрак: Киборги охотятся на нас! Защищайтесь!
-MSNSTR:RDS:ACT_I_FRGTN:M2:LEADER_SPEAKS_2|Староста деревни: Спасибо предупреждение! Эти войска теперь под вашем командованием.
+MSNSTR:RDS:ACT_I_FRGTN:M2:LEADER_SPEAKS_2|Староста деревни: Спасибо за предупреждение! Эти войска теперь под вашим командованием.
 MSNSTR:RDS:ACT_I_FRGTN:M2:GHOST_SPEAKS_3|Призрак: Торговец Смертью, пожалуйста... КАБАЛ слишком силён. Мы должны объединиться против него.
 MSNSTR:RDS:ACT_I_FRGTN:M2:DEATH_SPEAKS_3|Торговец Смертью: В кои-то веки мы согласны... пока что мы будем сражаться бок о бок.
-MSNSTR:RDS:ACT_I_FRGTN:M3:FORGOT3_OBJECTIVE_1_DETAIL|Согласно нашей сделки с ГСБ мы должны помочь защитить их базу. Взамен ГСБ дали нам стабильное соединение с ЕВА (расположенную в Штабе) для наших командных нужд. Строительный цех и Штаб должны уцелеть.
+MSNSTR:RDS:ACT_I_FRGTN:M3:FORGOT3_OBJECTIVE_1_DETAIL|Согласно нашей сделке с ГСБ мы должны помочь защитить их базу. Взамен ГСБ дали нам стабильное соединение с ЕВА (расположенной в Штабе) для наших командных нужд. Сборочный цех и Штаб должны уцелеть.
 MSNSTR:RDS:ACT_I_FRGTN:M3:FORGOT3_OBJECTIVE_2|Задача 2: Уничтожьте войска КАБАЛа в городе.
 MSNSTR:RDS:ACT_I_FRGTN:M3:FORGOT3_OBJECTIVE_2_DETAIL|Помогите ГСБ выбить КАБАЛа из города. Это позволит нам перегруппироваться и составить план контратаки.
-MSNSTR:RDS:ACT_I_FRGTN:M3:FORGOT3_OBJECTIVE_1|Задача 1: Защитите Строительный цех ГСБ и наш Штаб.
+MSNSTR:RDS:ACT_I_FRGTN:M3:FORGOT3_OBJECTIVE_1|Задача 1: Защитите Сборочный цех ГСБ и наш Штаб.
 MSNSTR:RDS:ACT_I_FRGTN:M3:FORGOT3_OBJECTIVE_3|Задача 3: Уничтожьте аванпост КАБАЛа на северо-востоке.
-MSNSTR:RDS:ACT_I_FRGTN:M3:FORGOT3_OBJECTIVE_3_DETAIL|ГСБ сфокусировалось на основной базу КАБАЛа. Мы сфокусируемся на аванпосте. Уничтожение аванпоста предоставит нам возможность использовать Катапульты.
+MSNSTR:RDS:ACT_I_FRGTN:M3:FORGOT3_OBJECTIVE_3_DETAIL|ГСБ сфокусировалось на основной базе КАБАЛа. Мы сфокусируемся на аванпосте. Уничтожение аванпоста предоставит нам возможность использовать Катапульты.
 MSNSTR:RDS:ACT_I_FRGTN:M3:FORGOT3_OBJECTIVE_4|Задача 4: Уничтожьте основную базу КАБАЛа.
 MSNSTR:RDS:ACT_I_FRGTN:M3:FORGOT3_OBJECTIVE_4_DETAIL|Основная база КАБАЛа тяжело укреплена от наземных и воздушных войск. Если мы сможем воспользоваться артиллерией... мы бы смогли проще пробиться сквозь оборону.
 MSNSTR:RDS:ACT_I_FRGTN:M3:CATAPULT_READY|Вы теперь можете строить артиллерию Катапульта в Автомастерской.
 MSNSTR:RDS:ACT_I_FRGTN:M4:FORGOT4_OBJECTIVE_1|Задача 1: Захватите 3 Экспериментальных цеха КАБАЛа при помощи Инженеров ГСБ.
 MSNSTR:RDS:ACT_I_FRGTN:M4:FORGOT4_OBJECTIVE_1_DETAIL|Пока ГСБ и Нод уничтожают Ядро КАБАЛа, мы должны лишить его передовых технологий. Захватите 3 Экспериментальных цеха, чтобы Инженеры ГСБ смогли удалить данные. НЕ УНИЧТОЖАЙТЕ Техцентры.
-MSNSTR:RDS:ACT_I_FRGTN:M4:GDI_SUCCESS|ГСБ успешно заразил Киборгов КАБАЛа. Они некотролируемы!
+MSNSTR:RDS:ACT_I_FRGTN:M4:GDI_SUCCESS|ГСБ успешно заразил Киборгов КАБАЛа. Они неконтролируемы!
 MSNSTR:RDS:ACT_I_FRGTN:M4:NOD_SUCCESS|Нод успешно прервало массовую добычу тиберия КАБАЛа. КАБАЛ больше не может строить войска.
 MSNSTR:RDS:ACT_I_FRGTN:M4:DEATH_DEALER_SPEAKS|Торговец Смертью: Спасибо за новые технологии, Призрак. Славик будет очень доволен.
 MSNSTR:RDS:ACT_I_FRGTN:M5:FORGOT5_OBJECTIVE_1|Задача 1: Разгромите армию Торговца Смертью.
@@ -852,7 +852,7 @@ MSNSTR:RDS:ACT_0:M1:WIN3|Солдат-мутант: Кто ты? Почему у
 MSNSTR:RDS:ACT_0:M1:WIN4|Инженер-мутант: Вы что, собираетесь умереть? Вот как это закончится для нас!
 MSNSTR:RDS:ACT_0:M1:WIN5|Тратос: Какое у тебя имя, дитя моё?
 MSNSTR:RDS:ACT_0:M1:WIN6|???: У меня нет имени, которым можно было бы гордиться.
-MSNSTR:RDS:ACT_0:M1:WIN7|Призрак: Мы поможем тебе отсыкать его. И мы будем рады твоему присоединению к нам.
+MSNSTR:RDS:ACT_0:M1:WIN7|Призрак: Мы поможем тебе отыскать его. И мы будем рады твоему присоединению к нам.
 MSNSTR:RDS:ACT_0:M1:WIN8|???: Спасибо...
 MSNSTR:RDS:ACT_0:M11:LINE_1|Тратос: Призрак, наш старый друг нашёл авиабазу ГСБ прямо на востоке отсюда.
 MSNSTR:RDS:ACT_0:M11:LINE_2|Тратос: Он сказал, что на ней есть два транспортника,\nкоторые помогут нам достичь исследовательской лаборатории.
@@ -892,7 +892,7 @@ MSNSTR:RDS:ACT_0:M2:GHOSTINJURED|???: Призрак был ранен! Я от�
 MSNSTR:RDS:ACT_0:M2:WIN1|Архон: Миссия выполнена. Хорошая работа, Командир.
 MSNSTR:RDS:ACT_0:M2:WIN2|???: Все, забирайте бронетехнику ГСБ. \nОй, и возьмите шарф - там будет прохладно.
 MSNSTR:RDS:ACT_0:M2:LOSE|МИССИЯ ПРОВАЛЕНА
-MSNSTR:RDS:ACT_0:M21:LINE_1|???: Чтож, это будет новый опыт.
+MSNSTR:RDS:ACT_0:M21:LINE_1|???: Что ж, это будет новый опыт.
 MSNSTR:RDS:ACT_0:M21:LINE_2|Призрак: Я надеюсь у нас не разыграется воздушная болезнь... \nили автобусовоздушная болезнь... или что-то типа неё.
 MSNSTR:RDS:ACT_0:M21:LINE_3|???: Я в порядке.
 MSNSTR:RDS:ACT_0:M21:LINE_4|Призрак: Можешь продолжить историю? \nЭто поможет мне не думать о турбулентности.
@@ -923,7 +923,7 @@ MSNSTR:RDS:ACT_0:M3:COMMANDPOSTDESTROYED|???: Хорошая работа. БТ�
 MSNSTR:RDS:ACT_0:M3:APCCAPTURED1|???: Чёрт, мост обвалился. Мы вынуждены будем ехать по льду.
 MSNSTR:RDS:ACT_0:M3:APCCAPTURED2|???: К счастью, БТР достаточно лёгок для того, чтобы перемещаться по льду.
 MSNSTR:RDS:ACT_0:M3:HOVERMLRS1|Призрак: Что это?
-MSNSTR:RDS:ACT_0:M3:HOVERMLRS2|???: РСЗО Шторм. ГСБ должно было быть закончил их разработку. Даже на воде больше не безопасно.
+MSNSTR:RDS:ACT_0:M3:HOVERMLRS2|???: РСЗО Шторм. В ГСБ, должно быть, закончили разработку. Даже на воде больше не безопасно.
 MSNSTR:RDS:ACT_0:M3:CONTACTWARNING|???: Лаборатория имела стандартную связь с аванпостом. Призрак, убеди местные войска, что нодовцы ответственны за прерывание связи.
 MSNSTR:RDS:ACT_0:M3:NODLIE1|Командир ГСБ: Вы с аванпоста? Что случилось? Почему нет связи?
 MSNSTR:RDS:ACT_0:M3:NODLIE2|Призрак: Нодовцы атаковали! Они взорвали Штаб до того, как мы смогли послать сигнал о помощи!
@@ -936,10 +936,10 @@ MSNSTR:RDS:ACT_0:M3:THERAIDBEGINS4|???: Слишком поздно для ск�
 MSNSTR:RDS:ACT_0:M3:THERAIDENDS|???: Ну вот и всё! Командир, ведите нас обратно к Транспортникам!
 MSNSTR:RDS:ACT_0:M3:GDICOMMANDERREALISESTRAP|Командир ГСБ: Светящиеся ублюдки! Вы заплатите за свой обман!
 MSNSTR:RDS:ACT_0:M3:GDICOMMANDERDIES|Командир ГСБ: АААААААААААААА!
-MSNSTR:RDS:ACT_0:M3:ENDTEAMDESTROYEDEARLY|???: А вы настырные, я впечетлена. Однако нам нужно уходить, быстро!
+MSNSTR:RDS:ACT_0:M3:ENDTEAMDESTROYEDEARLY|???: А вы настырные, я впечатлена. Однако нам нужно уходить, быстро!
 MSNSTR:RDS:ACT_0:M3:MLRSAMBUSH|Пилот Транспортника: Командир! Эти ховеры атакуют нас с воды!\nМы не можем взлететь, пока они не будут уничтожены!
 MSNSTR:RDS:ACT_0:M3:DISTRESSSIGNALSENT|???: Мы опоздали. Аванпост послал сигнал о помощи.
-MSNSTR:RDS:ACT_0:M3:ATTACKEDTOOEARLY|???: Командир, почему вы атаковали их? Теперь мы не сможем достичь лабораторию.
+MSNSTR:RDS:ACT_0:M3:ATTACKEDTOOEARLY|???: Командир, почему вы атаковали их? Теперь мы не сможем достичь лаборатории.
 MSNSTR:RDS:ACT_0:M3:LOSEACARRYALL|???: Транспортник был уничтожен. У нас больше нет пути домой.
 MSNSTR:RDS:ACT_0:M3:LOSEGHOSTSTALKER|Призрак убит.\nМИССИЯ ПРОВАЛЕНА
 MSNSTR:RDS:ACT_0:M3:LOSESYDNEY|???: Это... не должно... было... так... закончится...
