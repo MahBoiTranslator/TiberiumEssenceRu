@@ -4,18 +4,17 @@
 Данный локализатор является неофициальным языковым патчем для мода Tiberium Essence, который переводит интерфейс и весь текст мода с английского языка на русский язык. Также вместе с русификатором поставляются адаптированные для перевода карты. Ниже приведено описание переведённых и не переведённых элементов.
 
 Переведено:
-
-	+ полностью внутриигровое меню
-	+ способности
-	+ описания зданий и юнитов
-	+ фанатские миссии и испытания
+ * полностью внутриигровое меню
+ * способности
+ * описания зданий и юнитов
+ * фанатские миссии и испытания
 
 Не переведено:
+ * видео
+ * озвучка
 
-	- видео
-	- озвучка
+<details><summary>Список переведённых карт и кампаний</summary>
 
-Локализатор поддерживает перевод следующих карт и кампаний:
 * [CABAL Сampaign: Year Zero](https://www.moddb.com/mods/tiberium-essence/addons/te-fs-era-cabal-campaign-year-zero-updated)
 * [Forgotten Campaign: Death and the Ghost](https://www.moddb.com/mods/tiberium-essence/addons/te-prequel-forgotten-death-and-the-ghost-campaign)
 * [Forgotten Campaign: Forgotten Dawn](https://www.moddb.com/mods/tiberium-essence/addons/fan-made-te-forgotten-mission)
@@ -46,6 +45,7 @@
 * [GDI Ayers Rock](https://www.moddb.com/mods/tiberium-essence/addons/gdi-ayers-rock)
 * [Oprah Rich](https://www.moddb.com/mods/tiberium-essence/addons/te-oprah-rich)
 * [TS GDI Mission 1: Reinforce Phoenix Base](https://cdn.discordapp.com/attachments/539769358654898190/1208850293245222912/TE_TS_GDI_1_RDS.zip)
+</details>
 
 ## Порядок установки
 > [!NOTE]
