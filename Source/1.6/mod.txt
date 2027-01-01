@@ -140,7 +140,7 @@ NAME:GDIPREDATORTANK|Хищник
 TYPE:GDIPREDATORTANK|Средняя техника. Эффективна против техники, зданий
 DESC:GDIPREDATORTANK|
 TYPE:GDIBARRACKS|Производственное здание
-DESC:GDIBARRACKS|Trains GDI infantry \n Abilities: \n      » Replenish and heal garrisoned squads
+DESC:GDIBARRACKS|Обучение пехоты ГСБ.\nСпособности:\n     » Может лечить и восстанавливать отряды.
 TYPE:GDIWARFACTORY|Производственное здание
 DESC:GDIWARFACTORY|Производство техники ГСБ. \n Способности: \n     » Ремонт техники.
 TYPE:GDIPOWERPLANT|Техническое здание
@@ -154,7 +154,7 @@ TYPE:GDIDROPSHIPBAY|Техническое здание
 DESC:GDIDROPSHIPBAY|Дополнительное техническое здание. Предоставляет доступ к орбитальным технологиям и вызову транспортников. Развёртывает шагоход Мамонт II.\n Особые возможности: \n     » Штурмовая группа.\n     » ЭМИ бомбардировка.\n\nЦентр орбитального развёртывания может быть построен только в единственном экземпляре.
 NAME:GDITERRAFORMINGSTATION|Ультразвуковое орудие
 TYPE:GDITERRAFORMINGSTATION|Улучшенное оборонительное здание. Эффективно против техники
-DESC:GDITERRAFORMINGSTATION|Fires weaponized sound waves in a straight line. \n Abilities: \n      » Detects Stealth \n      » Interrupt Ion storms
+DESC:GDITERRAFORMINGSTATION|Выпускает ультразвуковую волну, поражающую все цели на линии огня.\nСпособности:\n     » Обнаруживает замаскированные объекты.\n     » Рассеивает ионные бури.
 NAME:GDIAABATTERY|Зенитная батарея
 TYPE:GDIAABATTERY|Оборонительное здание. Эффективно против авиации
 DESC:GDIAABATTERY|Способности:\n     » Обнаруживает замаскированные объекты.\n     » Стреляет через стены.\nУсовершенствования: \n     » Рейлган (Техцентр).
@@ -266,7 +266,7 @@ UPGRADEPREREQ:GDIEXTRAARMOR|Изобретается в штабе
 UPGRADETYPE:GDIEXTRAARMOR|Защита
 UPGRADEDESC:GDIEXTRAARMOR|Увеличение запаса здоровья + 20%.
 NAME:GDIEXTRAARMOR|Реактивная броня
-DESC:GDIEXTRAARMOR|Upgrades all Wolwerines, Titans, Tempest MLRS, Mammoth tanks and Disruptors with Reactive Armor. Increases maximum health + 20% \n \n Left-click to begin researching
+DESC:GDIEXTRAARMOR|Росомахи, Титаны, РСЗО Шторм, танки Мамонт и Дизрапторы получают реактивную броню. Максимальный запас здоровья увеличивается на 20%.\n\nДля изобретения щелкните на пиктограмме.
 UPGRADE:GDISHOCKWAVEUPGRADE|ЭМИ снаряды
 UPGRADENAME:GDISHOCKWAVEUPGRADE|ЭМИ сняряды
 UPGRADEPREREQ:GDISHOCKWAVEUPGRADE|Изобретается в техцентре
@@ -338,8 +338,8 @@ NAME:GDICOLOSSUS|Колосс
 TYPE:GDICOLOSSUS|Тяжёлый шагоход. Эффективен против техники
 DESC:GDICOLOSSUS|Способности:\n     » Стреляет через стены.\n     » Давит пехоту и техники.\n     » Вызов транспортника.\nУсовершенствования:\n     » Рейлган (Техцентр).\n     » Подкалиберные патроны (Штаб).
 NAME:GDIZONEDEFENDER|Защитники
-TYPE:GDIZONEDEFENDER|Heavy Infantry. Strong vs. Infantry, Structure, Aircraft.
-DESC:GDIZONEDEFENDER|Weapon deals extra damage to tiberium and tiberium based units and structures \n \n Upgrades: \n      » Power Packs (Armory)
+TYPE:GDIZONEDEFENDER|Тяжёлая пехота. Эффективна против пехоты, зданий, авиации
+DESC:GDIZONEDEFENDER|Оружие наносит повышенный урон кристаллам тиберия, а также войскам и зданиям на основе тиберия.\n\nУсовершенствования:\n     » Источники питания (Оружейный склад).
 NAME:PLAYERPOWERGDIAIRBORNE|Десант ГСБ
 TYPE:PLAYERPOWERGDIAIRBORNE|Подкрепление\n Время перезарядки: 3 мин
 DESC:PLAYERPOWERGDIAIRBORNE|
@@ -373,7 +373,7 @@ TYPE:NODMILITANTROCKET|Лёгкая пехота. Эффективна прот�
 DESC:NODMILITANTROCKET|Способности:\n     » Галлюциногенная граната.\nУсовершенствования:\n     » Офицеры Чёрной Руки (Тайный храм).\n     » Форсированная эволюция (Тайный храм).
 NAME:NODSABOTEUR|Диверсант
 TYPE:NODSABOTEUR|Лёгкая пехота. Вооружения не имеет
-DESC:NODSABOTEUR|Abilities: \n      » Stealthed while standing still \n      » Capture Building \n      » Booby Trap \n      » Repair Bridge \n      » Repair Building  \n \n Upgrades: \n      » Forced Evolution (Secret Shrine)
+DESC:NODSABOTEUR|Способности:\n     » Замаскирован, пока неподвижен.\n     » Захват зданий.\n     » Мина-ловушка.\n     » Ремонт мостов.\n     » Ремонт зданий.\nУсовершенствования:\n     » Форсированная эволюция (Тайный храм).
 NAME:NODCONFESSOR|Офицеры Чёрной Руки
 NAME:NODBLACKHAND|Адепты Чёрной Руки
 TYPE:NODBLACKHAND|Лёгкая пехота. Эффективна против пехоты, зданий
@@ -385,13 +385,13 @@ TYPE:NODCONFESSOR|Лёгкая пехота. Эффективна против �
 DESC:NODCONFESSOR|Способности:\n     » Галлюциногенная граната.\n     » Увеличивают боевую эффективность отрядов.\n     » Замаскированы, если неподвижны.
 NAME:NODREAPER|Киборг Жнец
 TYPE:NODREAPER|Лёгкий шагоход. Эффективен против техники, авиации
-DESC:NODREAPER|Abilities: \n      » Heal in Tiberium \n      » Artificial Web Launcher \n      » Crush light infantry \n \n Upgrades: \n      » Tiberium Missile (Tech Lab) \n      » Durable Materials (Secret Shirne)
-NAME:NODHEAVYREAPER|Decimator Cyborg
-TYPE:NODHEAVYREAPER|Medium Walker, Strong vs. Aircraft, Vehicle, Structure
+DESC:NODREAPER|Способности:\n     » Лечение от тибериевой радиации.\n     » Ракета с сетью.\n     » Давит лёгкую пехоту под ногами.\n\nУсовершенствования:\n     » Тибериевые ракеты (Экспериментальный цех).\n     » Прочные материалы (Тайный храм).
+NAME:NODHEAVYREAPER|Киборг Дециматор
+TYPE:NODHEAVYREAPER|Средний шагоход. Эффективен против авиации, техники, зданий
 DESC:NODHEAVYREAPER|Способности:\n     » Лечение от тибериевой радиации.\n     » Давит тяжёлую пехоту под ногами.\nУсовершенствования:\n     » Тибериевые источники питания (Экспериментальный цех).
 NAME:NODCYBORG|Киборги
 TYPE:NODCYBORG|Тяжёлая пехота. Эффективна против пехоты, лёгкой техники
-DESC:NODCYBORG|Abilities: \n      » Heals in Tiberium \n Upgrades: \n      » Tiberium Beam (Secret Shirne) \n      » Durable Materials (Secret Shirne)
+DESC:NODCYBORG|Способности:\n     » Лечение от тибериевой радиации.\nУсовершенствования:\n     » Тибериевые лазеры (Тайный храм).\n     » Прочные материалы (Тайный храм).
 NAME:NODCYBCOMM|Киборг Командос
 TYPE:NODCYBCOMM|Специальная пехота. Эффективна против пехоты, техники, зданий
 DESC:NODCYBCOMM|Способности:\n     » Лечение от тибериевой радиации.\n     » Сверхплотная плазма.\nУсовершенствования:\n     » Генератор маскирующего поля.\n\nКиборг Командос может быть построен только в единственном экземпляре.
@@ -615,11 +615,11 @@ UPGRADEDESC:NODVEHICLEREACTOR|Увеличение скорости стрель
 NAME:UPGRADENODVEHICLEREACTOR|Тибериевые источники питания
 TYPE:UPGRADENODVEHICLEREACTOR|Мобильность
 DESC:UPGRADENODVEHICLEREACTOR|Оснастить все Скорпионы, Василиски и Аватары тибериевыми источниками питания, которые питают оружие и двигатель.\nУвеличивает скорость стрельбы + 20%.\nУвеличивает скорость передвижения + 20%.\n\n Для изобретения щелкните на пиктограмме.
-UPGRADEPREREQ:ENHENCEDSERVO|Research at Secret Shirne
-UPGRADENAME:ENHENCEDSERVO|Durable Materials
+UPGRADEPREREQ:ENHENCEDSERVO|Изобретается в тайном храме
+UPGRADENAME:ENHENCEDSERVO|Прочные материалы
 UPGRADETYPE:ENHENCEDSERVO|Armor upgrade
 UPGRADEDESC:ENHENCEDSERVO|Increases health +20%
-NAME:ENHENCEDSERVO|Durable materials
+NAME:ENHENCEDSERVO|Прочные материалы
 TYPE:ENHENCEDSERVO|Armor upgrade
 DESC:ENHENCEDSERVO|Upgrades Cyborgs, Reapers, and Tarantula Drones with durable materials \n Increases health +20%
 NAME:AVATARINVISIBILITY2|Генератор маскирующего поля
@@ -697,7 +697,7 @@ DESC:ALIENCONTAMINATOR|Уничтожаемая пехота может прев
 NAME:ALIENDEVOURERTANK|Поглотитель
 TYPE:ALIENDEVOURERTANK|Лёгкая техника. Эффективна против техники, зданий
 DESC:ALIENDEVOURERTANK|Heal in Tiberium \n Abilities: \n      » Combine with Buzzers \n      » Conversion beam \n      » Amphibious propulsion \n Upgrades: \n      » Particle Accelerator (Nerve Center) \n      » Light Forcefield (Nerve Center)
-NAME:ALIENARACHNID|Talos
+NAME:ALIENARACHNID|Талос
 TYPE:ALIENARACHNID|Medium Vehicle. Strong vs. Vehicles, Structures.
 DESC:ALIENARACHNID|Heal in Tiberium \n Abilities: \n      » Combine with Buzzers \n      » Amphibious propulsion \n Upgrades: \n      » Light Forcefield (Nerve Centre)
 NAME:ALIENGUNWALKER|Бритва
@@ -711,7 +711,7 @@ DESC:ALIENSTINGRAY|Heal in Tiberium \n Has scythe talons - kills Infantry when r
 NAME:ALIENREAVER|Грабитель
 TYPE:ALIENREAVER|Лёгкая техника. Эффективна против зданий
 DESC:ALIENREAVER|Способности:\n     » Лечение от тибериевой радиации.\n     » Слияние с Осами.\n     » Телепортеры.\n     » Режим амфибии.\nУсовершенствования:\n     » Генераторы тяжёлых силовых щитов (Техноузел).
-NAME:ALIENTROOPER|Stalwarts
+NAME:ALIENTROOPER|Аколиты
 TYPE:ALIENTROOPER|Тяжёлая пехота. Эффективна против пехоты, зданий
 DESC:ALIENTROOPER|Способности:\n     » Лечение от тибериевой радиации.\n     » Ближний бой.\n     » Телепортеры.\nУсовершенствования:\n     » Телепортеры (Стазисная камера).\n     » Тибериевая интеграция (Стазисная камера).
 NAME:ALIENSNIPERTROOPER|Уничтожители
@@ -791,8 +791,8 @@ TYPE:ALIENSTASISCHAMBER|Техническое здание
 DESC:ALIENSTASISCHAMBER|Способности:\n     » Поле воскрешения (восстанавливает отряды Скринов).\n Предоставляет усовершенствования:\n     » Телепортеры.\n     » Тибериевая интеграция.\n     » Маяк телепортации.\n Особые возможности:\n     » Рой.\n     » Стазисный купол.
 DESC:ALIENGATEWAY|Производство техники Скринов.
 DESC:ALIENWARPBEACON|Производство авиации Скринов.\nСпособности:\n     » Создаёт ионную бурю (ремонтирует авиацию поблизости).\n Особые возможности: \n     » Ионная буря.
-NAME:ABILITYALIENEMPBURST|EMP Blast
-DESC:ABILITYALIENEMPBURST|Disable targeted vehicle or structure for 5 seconds. \n \n Left-click icon then left-click on target
+NAME:ABILITYALIENEMPBURST|Электромагнитный импульс
+DESC:ABILITYALIENEMPBURST|Выводит из строя выбранную машину или здание на 5 секунд.\n\nЩелкните на пиктограмме, затем - на цели.
 NAME:ABILITYDEVOURERTANKCONVERSIONBEAM|Поглощение
 DESC:ABILITYDEVOURERTANKCONVERSIONBEAM|Absorb Tiberium from the environment or Resource Structures to supercharge the tank's primary laser \n A supercharged laser will deal extra damage +50% \n \n Left-click on icon then left-click on target Tiberium cluster
 NAME:PLAYERPOWERRIFTGENERATOR|Искажение
@@ -881,7 +881,7 @@ DESC:PLAYERPOWERSUMMONMOTHERSHIP|
 NAME:PLAYERPOWERALIENASTEROID|Падение метеорита
 TYPE:PLAYERPOWERALIENASTEROID|Средство наступления\n Время перезарядки: 5 мин
 DESC:PLAYERPOWERALIENASTEROID|Обрушить искусственный метеорит на указанную местность.\nНаносит большой урон здания и оставляет кристалл тиберия на месте приземления.\n\nЩелкните на пиктограмме, затем - на нужном участке местности.
-NAME:CALLSUPPORTWARPSTRIKE|Invasion force
+NAME:CALLSUPPORTWARPSTRIKE|Войска вторжения
 TYPE:CALLSUPPORTWARPSTRIKE|Подкрепление\n Время перезарядки: 3 мин
 NAME:PLAYERPOWERLIGHTNINGSPIKE|Ионная буря
 TYPE:PLAYERPOWERLIGHTNINGSPIKE|Средство наступления\nВремя перезарядки: 5 мин
@@ -941,7 +941,7 @@ DESC:MUTANTROCKETMP|Способности:\n     » Лечение от т
 NAME:GHOSTSTALKER|Призрак
 TYPE:GHOSTSTALKER|Специальная пехота. Эффективна против техники, зданий
 DESC:GHOSTSTALKER|Способности:\n     » Лечение от тибериевой радиации.\n     » Уничтожает здания.\n     » Уничтожает шагоходы.\n\nПризрак может быть тренирован только в единственном экземпляре.
-NAME:MUTANTSNIPER|Hunter
+NAME:MUTANTSNIPER|Охотник
 TYPE:MUTANTSNIPER|Специальная пехота. Эффективна против пехоты
 DESC:MUTANTSNIPER|Способности:\n     » Лечение от тибериевой радиации.\n     » Зачистка занятых зданий.\n     » Постоянная маскировка.\n\nУмагон может быть тренирована только в единственном экземпляре.
 NAME:MUTANTHIJACKER|Угонщик
@@ -983,7 +983,7 @@ NAME:NEUTRALWEINHOLEMONSTER|Жильный монстр
 NAME:SURPRISECRATE|Таинственный контейнер
 DESC:SURPRISECRATE|Таинственный контейнер может содержать следующие эффекты:\n     » Раскрытие тумана войны на всей карте на 5 секунд.\n     » Небольшое тибериевое поле.\n     » Восстановление здоровья всех войск и зданий на карте.\n     » Разрушительный взрыв.\n     » Электромагнитный импульс.
 NAME:TECHBUILDINGMERCOUTPOST|Торговый аванпост
-NAME:TECHBUILDINGMERCOUTPOSTHUSK|Mutant Mercenary Outpost Rubble
+NAME:TECHBUILDINGMERCOUTPOSTHUSK|Руины торгового аванпоста мутантов
 DESC:TECHBUILDINGMERCOUTPOST|Захватив это здание, вы сможете нанимать торговцев.
 NAME:TECHBUILDINGMUTANTHOVEL|Лачуга
 DESC:TECHBUILDINGMUTANTHOVEL|Захватив это здание, вы сможете тренировать пехоту мутантов.
@@ -994,7 +994,7 @@ NAME:EMPCONTROLCENTERHUSK|EMP Control Center Rubble
 DESC:TECHBUILDINGHUSK|Use Engineer, Saboteur or Assimilator to rebuild this tech structure and restore its function
 NAME:KODIAKSUPPORTTEAM|Кадьяк II
 DESC:KODIAKSUPPORTTEAM|Deploys Kodiak II command ship near Tacitus Archive
-NAME:COLOSSUSSUPPORTTEAM|Colossus Assault Walker
+NAME:COLOSSUSSUPPORTTEAM|Штурмовой шагоход Колосс
 DESC:COLOSSUSSUPPORTTEAM|Deploys a Colossus battle mech near Tacitus Archive
 NAME:PREDATORSUPPORTTEAM|Predator Assault Team
 DESC:PREDATORSUPPORTTEAM|Deploys Predator tanks near Tacitus Archive
@@ -1002,7 +1002,7 @@ NAME:HEAVYREAPERSUPPORTTEAM|Decimator Cyborg
 DESC:HEAVYREAPERSUPPORTTEAM|Deploys a Decimator Cyborg near Tacitus Archive
 NAME:VENOMSUPPORTTEAM|Venom Scout Team
 DESC:VENOMSUPPORTTEAM|Deploys Venom Aircraft near Tacitus Archive
-NAME:CONQUERORSUPPORTTEAM|Conqueror
+NAME:CONQUERORSUPPORTTEAM|Завоеватель
 DESC:CONQUERORSUPPORTTEAM|Deploys Conqueror near Tacitus Archive
 NAME:ALIENBOMBERSUPPORTTEAM|Scourge Bomber
 DESC:ALIENBOMBERSUPPORTTEAM|Deploys Havoc Bombers near Tacitus Archive
