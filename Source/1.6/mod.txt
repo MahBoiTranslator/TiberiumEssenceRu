@@ -57,13 +57,13 @@ DESC:GDIJUMPJETTROOPER|Способности:\n     » Смена высо
 NAME:GDIMOBILEEMP|ЭМИ орудие
 TYPE:GDIMOBILEEMP|Средняя техника. Вооружения не имеет
 DESC:GDIMOBILEEMP|Способности:\n     » Электромагнитный импульс.
-NAME:GDIMOBILEFIRESTORM|Aegis
-TYPE:GDIMOBILEFIRESTORM|Medium Vehicle, Weaponless
-DESC:GDIMOBILEFIRESTORM|Abilities: \n      » Call for Transport (Orbital Deployment Center) \n      » Firestorm Shield \n \n Firestorm Shield improves armor of surrounded vehicles and structures + 25% and Absorbs EMP damage \n Only Gdi vehicles and structures benefits from Firestorm shield
+NAME:GDIMOBILEFIRESTORM|Эгида
+TYPE:GDIMOBILEFIRESTORM|Средняя техника. Вооружения не имеет
+DESC:GDIMOBILEFIRESTORM|Способности:\n     » Вызов транспортника (Центр орбитального развёртывания).\n     » Купол огненной бури.\n\nКупол повышает защиту техники и зданий поблизости на 25% и поглощает урон от ЭМИ.\nДействует только на технику и здания ГСБ.
 NAME:GDISURVEYOR|Наблюдатель
 TYPE:GDISURVEYOR|Лёгка техника. Вооружения не имеет
 DESC:GDISURVEYOR|Развёртывается в аванпост, который обеспечивает контроль над местностью и позволяет размещать здания, а также обнаруживает замаскированные объекты.\nСпособности:\n     » Развернуть наблюдатель.\n     » Вызов транспортника.
-TYPE:GDIOUTPOST|Structure. Strong vs. Vehicle, Aircraft.
+TYPE:GDIOUTPOST|Вспомогательное здание. Эффективно против техники, авиации
 DESC:GDIOUTPOST|Аванпост предоставляет дополнительную площадь для строительства.\n Способности:\n     » Обнаруживает замаскированные объекты.
 NAME:GDICONSTRUCTIONYARD|Сборочный цех
 TYPE:GDICONSTRUCTIONYARD|Производственное здание
@@ -74,7 +74,7 @@ DESC:GDIFIRESTORMGENERATOR|Создаёт временный купол, защ�
 DESC:GDIFIRESTORMGENERATORAURA|Генерирует защиту окружающей техники и зданий ГСБ обволакиванием плазмой.\n Способности: \n     » Увеличение защиты + 25%.\n     » Абсорбирует урон от ЭМИ снарядов.\n\nТолько техника и здания ГСБ получают выгоду от купола огненной бури.
 NAME:GDIMSA|Мобильный сенсор
 TYPE:GDIMSA|Лёгкая техника. Вооружения не имеет
-DESC:GDIMSA|Deploys in to immobile Sensor Array. \n Sensor Array detects stealth in a large area.
+DESC:GDIMSA|Развёртывается в стационарный сенсор.\nСенсор обнаруживает замаскированные объекты в большом радиусе.
 DESC:GDIMSADEPLOYED|Обнаруживает замаскированные объекты.
 NAME:GDIAPCEA|БТР
 TYPE:GDIAPCEA|Лёгкая техника. Эффективна против пехоты, авиации
@@ -959,7 +959,7 @@ NAME:MUTANTMAMMOTH|Мастодонт
 TYPE:MUTANTMAMMOTH|Тяжёлая техника. Эффективна против техники, зданий
 DESC:MUTANTMAMMOTH|Способности:\n     » Перевозит пехоту.
 DESC:MUTANTMAMMOTHMP|Способности:\n     » Перевозит пехоту.\n\nМастодонт может быть построен только в 3 раза.
-NAME:MUTANTMLRS|Looted Mlrs
+NAME:MUTANTMLRS|Трофейная РСЗО
 TYPE:MUTANTMLRS|Средняя техника. Эффективна против зданий
 DESC:MUTANTMLRS|
 NAME:MUTANTFERAL|Дикарь
@@ -992,7 +992,7 @@ DESC:TECHBUILDINGEXPANSIONPOINT|Capturing this Tech Building provides ground con
 NAME:TECHBUILDINGEXPANSIONPOINTHUSK|Tacitus Archive Rubble
 NAME:EMPCONTROLCENTERHUSK|EMP Control Center Rubble
 DESC:TECHBUILDINGHUSK|Use Engineer, Saboteur or Assimilator to rebuild this tech structure and restore its function
-NAME:KODIAKSUPPORTTEAM|Kodiak II
+NAME:KODIAKSUPPORTTEAM|Кадьяк II
 DESC:KODIAKSUPPORTTEAM|Deploys Kodiak II command ship near Tacitus Archive
 NAME:COLOSSUSSUPPORTTEAM|Colossus Assault Walker
 DESC:COLOSSUSSUPPORTTEAM|Deploys a Colossus battle mech near Tacitus Archive
