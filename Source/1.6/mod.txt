@@ -128,13 +128,13 @@ TYPE:GDIORCAREPAIRGROUND|Вспомогательное здание. Эффек
 DESC:GDIORCAREPAIRGROUND|Способности:\n     » Обнаруживает замаскированные объекты.\n     » Ремонтирует технику.\n     » Сворачивается в Ремонтный модуль Косатка.
 NAME:GDIDISRUPTOR|Дизраптор
 TYPE:GDIDISRUPTOR|Тяжёлая техника. Эффективна против пехоты, зданий
-DESC:GDIDISRUPTOR|Fires weaponized sound waves in a straight line \n Ignores line of sight \n Abilities: \n      » Call for Transport (Orbital Deployment Center) \n      » Focused Sonic Beam (Clear Garrison) \n      » Disrupt Ion Storms \n \n Upgrades:  \n      » Reactive Armor (Command Post)
+DESC:GDIDISRUPTOR|Выпускает ультразвуковую волну, поражающую все цели на линии огня.\nСпособности:\n     » Вызов транспортника (Центр орбитального развёртывания).\n     » Ультразвуковая волна (зачистка занятых зданий).\n     » Чистое небо (рассеивает ионные бури).\n\nУсовершенствования:\n     » Реактивная броня (Штаб).
 NAME:GDIMAMMOTHTANK|Мамонт
 TYPE:GDIMAMMOTHTANK|Тяжёлая техника. Эффективна против техники, авиации, зданий
-DESC:GDIMAMMOTHTANK|Abilities: \n      » Call for Transport (Orbital Deployment Center) \n       » Crush vehicles under tracks \n \n Upgrades:  \n      » Reactive Armor (Command Post) \n     » Rail Guns (Tech Center)
+DESC:GDIMAMMOTHTANK|Способности:\n     » Вызов транспортника (Центр орбитального развёртывания).\n     » Давит технику гусеницами.\n\nУсовершенствования:\n     » Реактивная броня (Штаб).\n     » Рейлган (Техцентр).
 NAME:GDIMAMMOTHMECH|Мамонт II
 TYPE:GDIMAMMOTHMECH|Сверхтяжёлый шагоход. Эффективен против любых целей
-DESC:GDIMAMMOTHMECH|Can be upgraded with additional weapons - Anti Aircraft Railguns or Grenade launchers. \n Abilities: \n      » Self Repair \n       » Crush vehicles under feet \n       » Can shoot over structures and walls \n \n Only one Mammoth Walker Mark II may be deployed at a time
+DESC:GDIMAMMOTHMECH|Можно дополнительно оснастить ПВО с рейлганами или Дискомётом.\nСпособности:\n     » Саморемонт.\n     » Давит технику под ногами.\n     » Стреляет через здания и стены.\n\nМамонт II может быть построен только в единственном экземпляре.
 DESC:GDIPITBULL|Споосбности: \n     » Обнаруживает замаскированные объекты.
 NAME:GDIPREDATORTANK|Хищник
 TYPE:GDIPREDATORTANK|Средняя техника. Эффективна против техники, зданий
@@ -617,11 +617,11 @@ TYPE:UPGRADENODVEHICLEREACTOR|Мобильность
 DESC:UPGRADENODVEHICLEREACTOR|Оснастить все Скорпионы, Василиски и Аватары тибериевыми источниками питания, которые питают оружие и двигатель.\nУвеличивает скорость стрельбы + 20%.\nУвеличивает скорость передвижения + 20%.\n\n Для изобретения щелкните на пиктограмме.
 UPGRADEPREREQ:ENHENCEDSERVO|Изобретается в тайном храме
 UPGRADENAME:ENHENCEDSERVO|Прочные материалы
-UPGRADETYPE:ENHENCEDSERVO|Armor upgrade
-UPGRADEDESC:ENHENCEDSERVO|Increases health +20%
+UPGRADETYPE:ENHENCEDSERVO|Защита
+UPGRADEDESC:ENHENCEDSERVO|Увеличение запаса здоровья на 20%.
 NAME:ENHENCEDSERVO|Прочные материалы
-TYPE:ENHENCEDSERVO|Armor upgrade
-DESC:ENHENCEDSERVO|Upgrades Cyborgs, Reapers, and Tarantula Drones with durable materials \n Increases health +20%
+TYPE:ENHENCEDSERVO|Защита
+DESC:ENHENCEDSERVO|Укрепить броню Киборгов, Жнецов и дронов Тарантул прочными материалами.\nЗапас здоровья увеличивается на 20%.
 NAME:AVATARINVISIBILITY2|Генератор маскирующего поля
 TYPE:AVATARINVISIBILITY2|Способность
 DESC:AVATARINVISIBILITY2|Оснастить Киборг Командос портативным генератором маскировочного поля.\n\nЛКМ - усовершенствование.
@@ -678,8 +678,8 @@ TYPE:NODSTEALTHCYBORG|Тяжёлая пехота. Эффективна прот
 DESC:NODSTEALTHCYBORG|
 NAME:ALIENASSIMILATOR|Ассимилятор
 TYPE:ALIENASSIMILATOR|Лёгкая пехота. Вооружения не имеет
-DESC:ALIENASSIMILATOR|Abilities: \n     » Phase out \n     » Capture Structure \n     » Repair Structure \n     » Repair Bridge
-NAME:ALIENMINDDRONE|Pacifier
+DESC:ALIENASSIMILATOR|Способности:\n     » Фазовый переход.\n     » Захват зданий.\n     » Ремонт зданий.\n     » Ремонт мостов.
+NAME:ALIENMINDDRONE|Доминатор
 TYPE:ALIENMINDDRONE|Тяжёлая пехота. Вооружения не имеет
 DESC:ALIENMINDDRONE|Способности:\n     » Лечение от тибериевой радиации.\n     » Контроль разума.\n     » Восполнение отрядов.\n     » Обнаруживает замаскированные объекты.\nУсовершенствования:\n     » Маяк телепортации (Стазисная камера).
 NAME:ALIENRAZORDRONES|Дезинтеграторы
@@ -696,10 +696,10 @@ TYPE:ALIENCONTAMINATOR|Лёгкая пехота. Эффективна прот�
 DESC:ALIENCONTAMINATOR|Уничтожаемая пехота может превратиться в Висцероидов.
 NAME:ALIENDEVOURERTANK|Поглотитель
 TYPE:ALIENDEVOURERTANK|Лёгкая техника. Эффективна против техники, зданий
-DESC:ALIENDEVOURERTANK|Heal in Tiberium \n Abilities: \n      » Combine with Buzzers \n      » Conversion beam \n      » Amphibious propulsion \n Upgrades: \n      » Particle Accelerator (Nerve Center) \n      » Light Forcefield (Nerve Center)
+DESC:ALIENDEVOURERTANK|Лечение от тибериевой радиации.\nСпособности:\n     » Слияние с Осами.\n     » Поглощение.\n     » Режим амфибии.\nУсовершенствования:\n     » Ускорители частиц (Мозговой центр).\n     » Генераторы лёгких силовых щитов (Мозговой центр).
 NAME:ALIENARACHNID|Талос
-TYPE:ALIENARACHNID|Medium Vehicle. Strong vs. Vehicles, Structures.
-DESC:ALIENARACHNID|Heal in Tiberium \n Abilities: \n      » Combine with Buzzers \n      » Amphibious propulsion \n Upgrades: \n      » Light Forcefield (Nerve Centre)
+TYPE:ALIENARACHNID|Средняя техника. Эффективна против техники, зданий
+DESC:ALIENARACHNID|Лечение от тибериевой радиации.\nСпособности:\n     » Слияние с Осами.\n     » Режим амфибии.\nУсовершенствования:\n     » Генераторы лёгких силовых щитов (Мозговой центр).
 NAME:ALIENGUNWALKER|Бритва
 TYPE:ALIENGUNWALKER|Лёгкая техника. Эффективна против пехоты, авиации
 DESC:ALIENGUNWALKER|Способности:\n     » Лечение от тибериевой радиации.\n     » Слияние с Осами.\n     » Режим амфибии.\nУсовершенствования:\n     » Усиление тиберием (Техноузел).\n     » Генераторы лёгких силовых щитов (Мозговой центр).
@@ -816,12 +816,12 @@ DESC:ABILITYCOMMANDEERWEAPON|Kill enemy unit to gain upgrade \n      » Mammoth 
 NAME:ALIENICHORSEED|Распыление тиберия
 TYPE:ALIENICHORSEED|
 DESC:ALIENICHORSEED|Создать небольшое поле тиберия в указанной местности.\n\nЩелкните на пиктограмме, затем - на нужном участке местности.
-UPGRADEPREREQ:ALIENAIRBURSTPLASMA|Research at Nerve Center
+UPGRADEPREREQ:ALIENAIRBURSTPLASMA|Изобретается в мозговом центре
 UPGRADEDESC:ALIENAIRBURSTPLASMA|Enable additional anti-air attack with splash damage \n Increases firepower vs aircraft
-UPGRADETYPE:ALIENAIRBURSTPLASMA|Weapon upgrade
-NAME:ALIENAIRBURSTPLASMA|Airburst Plasma Missile
-TYPE:ALIENAIRBURSTPLASMA|Weapon upgrade
-DESC:ALIENAIRBURSTPLASMA|Upgrades Stromrider with Airburst Plasma Missiles \n Enable additional anti-air attack with splash damage \n \n Left-click to begin researching
+UPGRADETYPE:ALIENAIRBURSTPLASMA|Вооружение
+NAME:ALIENAIRBURSTPLASMA|Плазменные ракеты с воздушным подрывом
+TYPE:ALIENAIRBURSTPLASMA|Вооружение
+DESC:ALIENAIRBURSTPLASMA|Оснастить Буревестников плазменными ракетами с воздушным подрывом.\nРакеты позволяют дополнительно атаковать авиацию и наносят урон по площади.\n\nДля изобретения щелкните на пиктограмме.
 UPGRADEPREREQ:ALIENBLINKPACK|Изобретается в оборонном комплексе
 UPGRADEDESC:ALIENBLINKPACK|Позволяет Десантникам и Аколитам телепортироваться в любую точку поля боя. 
 DESC:UPGRADEBLINKPACK|Оснащение Десантников и Аколитов телепортерами. \nДесантники и Аколиты получают возможность телепортироваться в любую точку поля боя. \n\n Для изобретения щелкните на пиктограмме.
@@ -931,7 +931,7 @@ DESC:TECHBUILDINGMUTANTGARAGE|Захватив это здание, вы смо�
 NAME:NEUTRALMUTANTMARAUDER|Мародёр
 TYPE:NEUTRALMUTANTMARAUDER|Лёгкая пехота. Эффективна против пехоты
 DESC:NEUTRALMUTANTMARAUDER|Способности:\n     » Лечение от тибериевой радиации.
-DESC:NEUTRALMUTANTMARAUDERMP|Abilities: \n      » Heal in Tiberium \n \n Max 3 units of this type may be trained at a time
+DESC:NEUTRALMUTANTMARAUDERMP|Способности:\n     » Лечение от тибериевой радиации.\n\nНа поле боя может находиться не более 3 отрядов Мародёров.
 NAME:TIBERIUMGRENADE|Тибериевые миномётные снаряды
 DESC:TIBERIUMGRENADE|Приказать атаковать миномётом по зданию. Зачищает занятое здание.\n\nЩелкните на пиктограмме, затем - на гарнизоне.
 NAME:MUTANTROCKET|Зенитчики
