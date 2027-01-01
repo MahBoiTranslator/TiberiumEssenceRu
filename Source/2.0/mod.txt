@@ -533,7 +533,7 @@ DESC:NODSUBWAYSTATION|Позволяет строить Входы в сеть �
 NAME:NODSUBWAYNODE|Вход в сеть туннелей
 TYPE:NODSUBWAYNODE|Вспомогательное здание
 DESC:NODSUBWAYNODE|Может перемещать до 3 отрядов между любыми входами в сеть туннелей.\nТребуется Центр сети туннелей для работы.\n\nЕсли все входы будут уничтожены, то войска в туннелях будут потеряны.
-NAME:ABILITYNODMONTAUKSUMMONTANKS|Жало скорпионов
+NAME:ABILITYNODMONTAUKSUMMONTANKS|Укус Скорпионов
 DESC:ABILITYNODMONTAUKSUMMONTANKS|Вызвать несколько танков Скорпион в указанную местность.\n\nЩелкните на пиктограмме, затем - на нужном участке местности.
 NAME:ABILITYNODMONTAUKSUMMONINFANTRY|Разведывательная поддержка
 DESC:ABILITYNODMONTAUKSUMMONBIKES|Вызвать несколько отрядов Боевиков и Гранатомётчиков в указанную местность.\n\nЩелкните на пиктограмме, затем - на нужном участке местности.
