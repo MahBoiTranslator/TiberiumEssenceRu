@@ -45,6 +45,8 @@
 * [GDI Ayers Rock](https://www.moddb.com/mods/tiberium-essence/addons/gdi-ayers-rock)
 * [Oprah Rich](https://www.moddb.com/mods/tiberium-essence/addons/te-oprah-rich)
 * [TS GDI Mission 1: Reinforce Phoenix Base](https://cdn.discordapp.com/attachments/539769358654898190/1208850293245222912/TE_TS_GDI_1_RDS.zip)
+* [TE 2.0 Purple Revolution - For Udo Kier](https://www.moddb.com/mods/tiberium-essence/addons/te-20-purple-revolution-for-udo-kier)
+
 </details>
 
 ## Порядок установки
