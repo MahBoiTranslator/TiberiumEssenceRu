@@ -69,6 +69,7 @@
 	Carnius     : Создание Tiberium Essence
 	DarthJane   : Создание WrathED
 	AlexanderMS : Создание редактора Turbo String Table Editor
+	Starkku     : Создание CSFTool
 	Sgor00      : Советы по переименованию и компиляции карт
 	m3tro       : Советы по скриптам World Builder
 	MrChaser    : Клиннинг и популяризация перевода
@@ -76,11 +77,6 @@
 Прочая информация
 	Подробнее про мод можно почитать по ссылке: 
 		https://cncseries.ru/tiberium-essence/
-
-	Вся информация по обновлению локализатора
-	 будет появляться в группе ВКонтакте 
-	 сайта C&C Series: 
-		https://vk.com/cncseries
 
 	Если вам понравился перевод данного мода, 
 	 то советую вам также попробовать 
