@@ -707,7 +707,7 @@ TYPE:ALIENSEEKERTANK|Лёгкая техника. Эффективна прот�
 DESC:ALIENSEEKERTANK|Способности:\n     » Лечение от тибериевой радиации.\n     » Слияние с Осами.\n     » Режим амфибии.\n     » Обнаруживает замаскированные объекты.\nУсовершенствования:\n     » Усиление тиберием (Техноузел).\n     » Генераторы лёгких силовых щитов (Мозговой центр).
 NAME:ALIENSTINGRAY|Манта
 TYPE:ALIENSTINGRAY|Средняя техника. Эффективна против пехоты, техники
-DESC:ALIENSTINGRAY|Heal in Tiberium \n Has scythe talons - kills Infantry when run over \n Abilities: \n      » Combine with Buzzers \n      » Deploy Ion Storm (Ion Storm Generator) \n      » Amphibious propulsion \n Upgrades: \n      » Ion Storm Generator (Technology Assembler) \n      » Heavy Forcefield (Technology Assembler)
+DESC:ALIENSTINGRAY|Лечение от тибериевой радиации.\nПри наезде уничтожает пехоту серповидными когтями.\nСпособности:\n     » Слияние с Осами.\n     » Создание ионной бури (требуется генератор ионной бури).\n     » Режим амфибии.\nУсовершенствования:\n     » Генераторы ионной бури (Техноузел).\n     » Генераторы тяжёлых силовых щитов (Техноузел).
 NAME:ALIENREAVER|Грабитель
 TYPE:ALIENREAVER|Лёгкая техника. Эффективна против зданий
 DESC:ALIENREAVER|Способности:\n     » Лечение от тибериевой радиации.\n     » Слияние с Осами.\n     » Телепортеры.\n     » Режим амфибии.\nУсовершенствования:\n     » Генераторы тяжёлых силовых щитов (Техноузел).
@@ -727,10 +727,10 @@ TYPE:ALIENMOTHERSHIP|Сверхтяжёлая авиация. Эффективн
 DESC:ALIENMOTHERSHIP|
 NAME:ALIENMOTHERSHIP2|Левиафан
 TYPE:ALIENMOTHERSHIP2|Сверхтяжёлая авиация. Эффективна против наземных целей
-DESC:ALIENMOTHERSHIP2|Gain +10% Armor and Attack bonus in Ion Storms \n Heals in Ion Storm \n Has Forcefield generator \n Abilities: \n      » Deploy Ion Storm
+DESC:ALIENMOTHERSHIP2|В ионной буре защита и наносимый урон увеличиваются на 10%.\nВосстанавливает здоровье в ионной буре.\nОснащён генератором силового щита.\nСпособности:\n     » Создание ионной бури.
 NAME:ALIENSTORMRIDER|Буревестник
 TYPE:ALIENSTORMRIDER|Авиация. Эффективна против техники, авиации
-DESC:ALIENSTORMRIDER|Gain +10% Armor and Attack bonus in Ion Storms  \n Heals in Ion Storm \n Upgrades: \n      » Light Forcefield (Nerve Centre) \n      » Airburst Plasma Missile (Nerve Centre)
+DESC:ALIENSTORMRIDER|В ионной буре защита и наносимый урон увеличиваются на 10%.\nВосстанавливает здоровье в ионной буре.\nУсовершенствования:\n     » Генераторы лёгких силовых щитов (Мозговой центр).\n     » Плазменные ракеты (Мозговой центр).
 NAME:ALIENDEVASTATORWARSHIP|Опустошитель
 TYPE:ALIENDEVASTATORWARSHIP|Тяжёлая авиация. Эффективна против пехоты, зданий
 DESC:ALIENDEVASTATORWARSHIP|Дальнобойная артиллерия.\nУвеличение защиты + 10% и наносимого урона при нахождении в ионной буре.\nСпособности:\n     » Лечение от ионной бури.\nУсовершенствования:\n     » Генераторы тяжёлых силовых щитов (Техноузел).
@@ -794,7 +794,7 @@ DESC:ALIENWARPBEACON|Производство авиации Скринов.\nС
 NAME:ABILITYALIENEMPBURST|Электромагнитный импульс
 DESC:ABILITYALIENEMPBURST|Выводит из строя выбранную машину или здание на 5 секунд.\n\nЩелкните на пиктограмме, затем - на цели.
 NAME:ABILITYDEVOURERTANKCONVERSIONBEAM|Поглощение
-DESC:ABILITYDEVOURERTANKCONVERSIONBEAM|Absorb Tiberium from the environment or Resource Structures to supercharge the tank's primary laser \n A supercharged laser will deal extra damage +50% \n \n Left-click on icon then left-click on target Tiberium cluster
+DESC:ABILITYDEVOURERTANKCONVERSIONBEAM|Поглощение тиберия из естественных источников или зданий, содержащих его, для особой зарядки основного лазера танка.\nЗаряженный лазер наносит дополнительный урон + 50%.\n\nЩелкните на пиктограмме, затем - на тиберии или здании, содержащем тиберий.
 NAME:PLAYERPOWERRIFTGENERATOR|Искажение
 TYPE:PLAYERPOWERRIFTGENERATOR|Супероружие
 DESC:PLAYERPOWERRIFTGENERATOR|Искажение пространства на большом участке поля боя и нанесение урона всем находящимся там объектам на протяжении некоторого периода времени. \n \n Щелкните на пиктограмме, затем - на нужном участке местности.
@@ -812,16 +812,16 @@ NAME:ABILITYIONSTORM|Ионная буря
 DESC:ABILITYIONSTORM|Создать ионную бурю на месте боевой единицы.\nСпособности:\n     » Ионная буря восстанавливает здоровье авиации Скринов.\n     » Улучшает защиту и наносимый урон .\n     » Наносит урон вражеским войскам и зданиям.\n \nЛКМ - применение способности.
 DESC:ABILITYBLINKPACK|Перемещение в указанную точку на поле боя. \n \n Щелкните на пиктограмме, затем - на нужном участке местности.
 NAME:ABILITYCOMMANDEERWEAPON|Реквизирование
-DESC:ABILITYCOMMANDEERWEAPON|Kill enemy unit to gain upgrade \n      » Mammoth Tank » Increases health +25%, Adds Plasma Missile Turret  \n      » Disruptor » Adds Sonic weapon \n      » Stealth Tank » Adds Stealth Generator \n      » Avatar » Adds two Beam Cannons
+DESC:ABILITYCOMMANDEERWEAPON|Уничтожая вражескую технику, Завоеватель получает усовершенствования.\n     » Мамонт » Увеличение запаса здоровья на 25% и турель с плазменными ракетами.\n     » Дизраптор » Ультразвуковое орудие.\n     » Невидимка » Генератор маскирующего поля.\n     » Аватар » Две лучевые пушки.
 NAME:ALIENICHORSEED|Распыление тиберия
 TYPE:ALIENICHORSEED|
 DESC:ALIENICHORSEED|Создать небольшое поле тиберия в указанной местности.\n\nЩелкните на пиктограмме, затем - на нужном участке местности.
 UPGRADEPREREQ:ALIENAIRBURSTPLASMA|Изобретается в мозговом центре
-UPGRADEDESC:ALIENAIRBURSTPLASMA|Enable additional anti-air attack with splash damage \n Increases firepower vs aircraft
+UPGRADEDESC:ALIENAIRBURSTPLASMA|Открывает дополнительную атаку по наземным и воздушным целям.\nРакеты наносят урон по площади.
 UPGRADETYPE:ALIENAIRBURSTPLASMA|Вооружение
-NAME:ALIENAIRBURSTPLASMA|Плазменные ракеты с воздушным подрывом
+NAME:ALIENAIRBURSTPLASMA|Плазменные ракеты
 TYPE:ALIENAIRBURSTPLASMA|Вооружение
-DESC:ALIENAIRBURSTPLASMA|Оснастить Буревестников плазменными ракетами с воздушным подрывом.\nРакеты позволяют дополнительно атаковать авиацию и наносят урон по площади.\n\nДля изобретения щелкните на пиктограмме.
+DESC:ALIENAIRBURSTPLASMA|Оснастить Буревестников плазменными ракетами.\nРакеты наносят урон по площади при атаке наземных и воздушных целей.\n\nДля изобретения щелкните на пиктограмме.
 UPGRADEPREREQ:ALIENBLINKPACK|Изобретается в оборонном комплексе
 UPGRADEDESC:ALIENBLINKPACK|Позволяет Десантникам и Аколитам телепортироваться в любую точку поля боя. 
 DESC:UPGRADEBLINKPACK|Оснащение Десантников и Аколитов телепортерами. \nДесантники и Аколиты получают возможность телепортироваться в любую точку поля боя. \n\n Для изобретения щелкните на пиктограмме.
@@ -830,7 +830,7 @@ UPGRADEDESC:ALIENLIGHTSHIELD|Поглощают часть урона, а так
 UPGRADETYPE:ALIENLIGHTSHIELD|Защита
 NAME:ALIENLIGHTSHIELD|Генераторы лёгких силовых щитов
 TYPE:ALIENLIGHTSHIELD|Защита
-DESC:ALIENLIGHTSHIELD|Оснастить Бритв, Искателей, Поглотителей, Мант и Stromrider Генерторами лёгких силовых щитов. Поглощают часть урона, а также один электромагнитный импульс. Здоровье щита составляет 25% от здоровья его обладателя.\n\n Для изобретения щелкните на пиктограмме.
+DESC:ALIENLIGHTSHIELD|Оснастить Бритв, Искателей, Поглотителей, Мант и Буревестников генераторами лёгких силовых щитов. Поглощают часть урона, а также один электромагнитный импульс. Здоровье щита составляет 25% от здоровья его обладателя.\n\n Для изобретения щелкните на пиктограмме.
 UPGRADENAME:ALIENFORCEFIELDGENERATORS|Генераторы тяжёлых силовых щитов
 UPGRADEDESC:ALIENFORCEFIELDGENERATORS|Поглощают часть урона, а также один электромагнитный импульс.\nЗдоровье щита составляет 33% от здоровья его обладателя.\nЩит восстанавливается по истечение 120 секунд после уничтожения.
 UPGRADEPREREQ:ALIENFORCEFIELDGENERATORS|Изобретается в техноузле
@@ -860,10 +860,10 @@ UPGRADETYPE:ALIENTIBERIUMSHARDS|Вооружение
 UPGRADEDESC:ALIENTIBERIUMSHARDS|Увеличение наносимого урона + 20%.\nУвеличение здоровья + 12%.
 NAME:ALIENTIBERIUMSHARDS|Усиление тиберием
 TYPE:ALIENTIBERIUMSHARDS|Вооружение
-DESC:ALIENTIBERIUMSHARDS|Enhances all Seekers, Razorbacks, Stormriders and Ravages with Tiberium \n Increases attack damage +20% \n Increases maximum health +12% \n \n Left-click icon to begin researching
+DESC:ALIENTIBERIUMSHARDS|Усилить тиберием всех Искателей, Бритв, Буревестников и Разорителей.\nНаносимый урон увеличивается на 20%.\nМаксимальный запас здоровья увеличивается на 12%.\n\nДля изобретения щелкните на пиктограмме.
 UPGRADE:PLASMADISKLAUNCHER|Ускоритель Частиц
 NAME:UPGRADEPLASMADISKLAUNCHER|Ускорители частиц
-DESC:UPGRADEPLASMADISKLAUNCHER|Upgrades all Disintegrators, Devourer Tanks and Annihilators with Particle Accelerator. \n Increases maximum weapon range +25% \n \n Left-click icon to begin researching
+DESC:UPGRADEPLASMADISKLAUNCHER|Оснастить всех Дезинтеграторов, Поглотителей и Аннигиляторов ускорителями частиц.\nМаксимальная дальность стрельбы увеличивается на 25%.\n\nДля изобретения щелкните на пиктограмме.
 UPGRADEPREREQ:ALIENPLASMADISCLAUNCHER|Изобретается в мозговом центре
 UPGRADENAME:ALIENPLASMADISCLAUNCHER|Ускорители частиц
 UPGRADEDESC:ALIENPLASMADISCLAUNCHER|Увеличение дальности стрельбы + 25%.
@@ -904,7 +904,7 @@ DESC:PLAYERPOWERPHASEFIELD|Частичное перемещение техни�
 NAME:PLAYERPOWERCRYSTALSHIELD|Стазисный купол
 TYPE:PLAYERPOWERCRYSTALSHIELD|Средство обороны\nВремя перезарядки: 5 мин
 DESC:PLAYERPOWERCRYSTALSHIELD|Создаёт купол, защищающий и деактивирующий войска внутри него.\n\n Щелкните на пиктограмме, затем - на нужном участке местности.
-DESC:CALLSUPPORTWARPSTRIKE|Deploys several squads of Shock Troopers, Stalwarts, and Psy Troopers on the battlefield. \n \n Left-click icon then left-click on target location
+DESC:CALLSUPPORTWARPSTRIKE|Вызвать на поле боя несколько отрядов Десантников, Аколитов и Пси-бойцов.\n\nЩелкните на пиктограмме, затем - на нужном участке местности.
 NAME:ALIENSHIELDGENERATOR|Генератор стазисного купола
 TYPE:ALIENSHIELDGENERATOR|Оборонительное здание
 DESC:ALIENSHIELDGENERATOR|Особые возможности: \n     » Стазисный купол.
