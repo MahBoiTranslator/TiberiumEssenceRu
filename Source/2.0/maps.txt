@@ -1861,3 +1861,34 @@ MSNSTR:RDS:TSGDI01:OBJECTIVE2|Задача 2: Постройте Казарму 
 MSNSTR:RDS:TSGDI01:OBJECTIVE3|Задача 3: Уничтожьте все войска Нод в регионе.
 MSNSTR:RDS:TSGDI01:WIN|МИССИЯ ВЫПОЛНЕНА
 MSNSTR:RDS:TSGDI01:LOSE|МИССИЯ ПРОВАЛЕНА
+MSNSTR:RDS:PR:BRIEFING|Пурпурная революция
+MSNSTR:RDS:PR:BRIEFING_DETAIL|Пока доктор Эйнштейн был в плену в Египте, Юрий заставил его построить секретную машину времени. Теперь в отчаянной попытке спастись от объединённых сил Альянса и СССР Юрий запускает её. Пески времени закручиваются вихрем. Солдаты Альянса по ошибке берут в плен клона Юрия, как две капли воды похожего на оригинал. Самому Юрию удаётся бежать. Но машина Эйнштейна способна на большее, чем просто путешествия во времени...\n\nЮрий: Что это? Кто здесь?\nСолдат: Стой! Именем Кейна, покажись!\nЮрий: Товарищ Кейн? А это может быть забавно... Смотри мне прямо в глаза...\n\nЗадача: Уничтожьте Главный храм, где прячется Кейн.
+MSNSTR:RDS:PR:BATTLECONTROLESTABLISHED|****УПРАВЛЕНИЕ ПОЛЕМ БОЯ ВКЛЮЧЕНО****
+MSNSTR:RDS:PR:INTRO1|Юрий: Значит, товарищ Кейн и Братство свергли Сталина.
+MSNSTR:RDS:PR:PSYCHICSENSOR|Юрий: Мой пси-сенсор обнаружит войска Кейна ещё до того, как они попытаются напасть на меня.
+MSNSTR:RDS:PR:COBRAROCKETHINT|Подсказка: ПВО может сбивать ракеты, выпущенные Кобрами.
+MSNSTR:RDS:PR:KANEKIROVS|ВНИМАНИЕ: Обнаружена воздушная армада противника!
+MSNSTR:RDS:PR:OBJECTIVE|Задача: Уничтожьте Главный храм, где прячется Кейн.
+MSNSTR:RDS:PR:UDO|Удо Кир\n14.10.1944 – 23.11.2025\nЕдинственный и неповторимый Юрий
+MSNSTR:RDS:PR:WIN|МИССИЯ ВЫПОЛНЕНА
+MSNSTR:RDS:PR:LOSE|МИССИЯ ПРОВАЛЕНА
+MSNSTR:RDS:PR:NAME:INVULNRABILITY|Неуязвимость
+MSNSTR:RDS:PR:NAME:PSICORPSTROOPER|Боец Пси-корпуса
+MSNSTR:RDS:PR:NAME:IRONCURTAINDEVICE|Железный занавес
+MSNSTR:RDS:PR:NAME:TERRORDRONE|Террор-дрон
+MSNSTR:RDS:PR:NAME:KIROVAIRSHIP|Дирижабль Киров
+MSNSTR:RDS:PR:NAME:SERVICDEPOT|Ремонтное депо
+MSNSTR:RDS:PR:NAME:MISSILESILO|Ракетная шахта
+MSNSTR:RDS:PR:NAME:PSYCHICSENSOR|Пси-сенсор
+MSNSTR:RDS:PR:NAME:CLONINGVATS|Чаны клонирования
+MSNSTR:RDS:PR:NAME:PROP|Декорация
+MSNSTR:RDS:PR:NAME:BLUEZONESKYA|Небо синей зоны А
+MSNSTR:RDS:PR:NAME:PROPNAME|Название декорации
+MSNSTR:RDS:PR:NAME:GRPLIGHT04|Источник света GRP 04
+MSNSTR:RDS:PR:NAME:ALIENCRYSTALSHIELD|Кристаллический щит пришельцев
+MSNSTR:RDS:PR:NAME:NODSERVICEDEPOT|Ремонтное депо Нод
+MSNSTR:RDS:PR:NAME:ORE|Руда
+MSNSTR:RDS:PR:NAME:GEMS|Драгоценные камни
+MSNSTR:RDS:PR:NAME:TIBERIUM_FIELD|Тибериевое поле
+MSNSTR:RDS:PR:NAME:TIBERIUM_FIELDBLUE|Поле синего тиберия
+MSNSTR:RDS:PR:DESC:INVULNRABILITY|Техника и здания не получают урона в течение 30 секунд.
